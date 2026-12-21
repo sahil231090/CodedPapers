@@ -15,9 +15,12 @@ Fit error is at the sampling-noise floor for a 3-year window (split-half noise 1
 
 **Key replication lesson:** IV must be inverted from option mid prices, as the paper does from closing prices. Vendor-supplied IV (OptionsDX) is stale enough to destroy the fit (strike-neighbour correlation 0.956 vs the paper's 0.996–0.998; RMSE 10.9pp vs 1.67pp).
 
+**[View the executed notebook with all outputs](https://htmlpreview.github.io/?https://github.com/sahil231090/CodedPapers/blob/main/implied-volatility-field-theory/spx_vol_surface_fit.html)** — plots, tables and animations, no setup needed.
+
 ## Contents
 
-- `spx_vol_surface_fit.ipynb` — the full walkthrough: paper explainer, data summary, IV surface and animated surface/change dynamics, coordinate transformation, optimisation, parameter comparison vs the paper, fit-by-year stability. Open in Colab and Run all.
+- `spx_vol_surface_fit.html` — executed notebook rendered to HTML (all outputs).
+- `spx_vol_surface_fit.ipynb` — executed notebook (outputs saved); — the full walkthrough: paper explainer, data summary, IV surface and animated surface/change dynamics, coordinate transformation, optimisation, parameter comparison vs the paper, fit-by-year stability. Open in Colab and Run all.
 - `fit_spx_vol_surface.py` — gridding, empirical correlation (noise-corrected), five-parameter fit. `python fit_spx_vol_surface.py --demo` runs a synthetic recovery test.
 - `optionsdx_loader.py` — loads OptionsDX end-of-day archives into the fit's input format (forwards/rates recovered from put–call parity).
 - `convert_to_parquet.py` — converts OptionsDX archives to one analytics-friendly Parquet file per quarter.
