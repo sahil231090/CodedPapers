@@ -34,6 +34,21 @@ information to him. The paper prices that trade-off (the
   β^α > 0 creates the adverse selection she is avoiding, so
   the optimal β^α = 0 and the shadow price is exactly zero.
 
+## The optimisation, step by step
+
+![Optimisation walkthrough](optimisation_walkthrough.gif)
+
+The optimiser walking the exact $J^M(\beta^0,\beta^\alpha)$ surface:
+**(1)** no signal, optimise $\beta^0$ alone ($\to1.41$, $J^M\approx5.89$);
+**(2)** unlock skew $\beta^\alpha$ — $\beta^0$ collapses as protection
+moves from spread to skew; **(3)** joint optimum from a far corner
+($(0.62,0.31)$, $J^M\approx7.21$, flat ridge in $\beta^0$);
+**(4)** leak limit $\varepsilon_I=\infty,\varepsilon_M=0$ — any
+$\beta^\alpha>0$ publishes $\alpha$, so the optimum jumps to the
+$\beta^\alpha=0$ boundary, $(\beta^0,\beta^\alpha)=(0,0)$,
+$J^M=8.31$. The same animation is an interactive player in §7b of
+the notebook (Colab).
+
 ## Replication results vs the paper
 
 Clean case (β^Q = 0, no inventory penalties — closed form,
@@ -74,6 +89,9 @@ Corollary 4.4, by quadrature):
   Rendered: [`market_making_leakage.html`](market_making_leakage.html).
 - [`market_making_leakage.py`](market_making_leakage.py) — the
   same computations as a standalone script.
+- [`optimisation_walkthrough.gif`](optimisation_walkthrough.gif) —
+  the four-stage optimisation animation above (also §7b of the
+  notebook as an interactive player in Colab).
 
 Caveats: monopolist market maker, no filtering of α from order
 flow, constant linear quotes. The mechanisms and comparative

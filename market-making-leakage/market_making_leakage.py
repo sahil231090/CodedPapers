@@ -137,6 +137,92 @@ ax[1].set_xlabel(r'$\beta^\alpha$ (half-spread re-optimised)'); ax[1].set_ylabel
 ax[1].set_title('Skew too little / too much both cost her'); ax[1].legend()
 plt.tight_layout(); plt.show()
 
+from matplotlib.animation import FuncAnimation, PillowWriter
+from IPython.display import HTML
+
+def perf_leak(b0, ba):
+    # eps_I=inf, eps_M=0: ba>0 -> he recovers alpha (clean case);
+    # ba=0 exactly -> he knows nothing, J^I=0, J^M = uninformed profit
+    jm, ji, un = performances(b0, ba)
+    return (un, 0.0, un) if ba == 0 else (jm, ji, un)
+
+def coord_ascent(start, lock_ba=False, leak=False, n=18):
+    f = perf_leak if leak else performances
+    b0, ba = start; sb, sa = 0.35, 0.12; pts = []
+    for _ in range(n):
+        pts.append((b0, ba)); cur = f(b0, ba)[0]; best = None
+        for c in [(b0+sb,ba),(b0-sb,ba),(b0,ba+sa),(b0,ba-sa),
+                  (b0+sb,ba+sa),(b0-sb,ba+sa),(b0+sb,ba-sa),(b0-sb,ba-sa)]:
+            if c[0] < 0 or c[1] < 0 or c[1] > 0.75 or (lock_ba and c[1] != 0): continue
+            v = f(c[0], c[1])[0]
+            if v > cur + 1e-9 and (best is None or v > best[2]): best = (c[0], c[1], v)
+        if best: b0, ba = best[0], best[1]
+        else: sb *= 0.55; sa *= 0.55
+    pts.append((b0, ba)); return pts
+
+s1 = coord_ascent((1.9, 0.0), lock_ba=True)          # stage 1: beta0 only
+s2 = coord_ascent(s1[-1])                            # stage 2: unlock skew
+pts3 = []
+minimize(lambda x: -performances(x[0], x[1])[0], [1.7, 0.65], method='Nelder-Mead',
+         callback=lambda xk: pts3.append(tuple(xk)),
+         options={'maxiter': 60, 'xatol': 0.002, 'fatol': 0.0005})
+s3 = [(1.7, 0.65)] + pts3                            # stage 3: joint, far corner
+s4 = coord_ascent((1.7, 0.65), leak=True) + [(0.35, 0.0), (0.0, 0.0)]  # stage 4: leak
+for name, s in [('1 no signal', s1), ('2 unlock skew', s2), ('3 joint', s3), ('4 leak', s4)]:
+    f = perf_leak if name.startswith('4') else performances
+    print(name, 'ends at beta0=%.3f beta_alpha=%.3f  J^M=%.3f' % (*s[-1], f(*s[-1])[0]))
+
+b0g3, bag3 = np.linspace(0, 2, 81), np.linspace(0, 0.75, 61)
+grid_clean = np.array([[performances(x, y)[0] for x in b0g3] for y in bag3])
+grid_leak = grid_clean.copy()
+grid_leak[0, :] = [perf_leak(x, 0.0)[0] for x in b0g3]  # bright boundary row
+
+stages = [
+ ("1 · No signal: optimise β⁰ only (βᵅ = 0)", s1, False,
+  "wider spread deters flow,\nbut protects vs adverse selection"),
+ ("2 · Unlock skew βᵅ", s2, False,
+  "skew taxes his edge directly:\nβ⁰ collapses as βᵅ rises"),
+ ("3 · Joint optimum from a far corner", s3, False,
+  "flat ridge in β⁰;\nβᵅ ≈ 0.31 is pinned down"),
+ ("4 · Leak limit εI=∞, εM=0", s4, True,
+  "any βᵅ>0 publishes α;\noptimum jumps to βᵅ=0, β⁰=0"),
+]
+frames = []
+for si, (_, pts, _, _) in enumerate(stages):
+    idx = sorted(set(np.linspace(0, len(pts)-1, min(len(pts), 10)).round().astype(int)))
+    frames += [(si, int(i)) for i in idx] + [(si, len(pts)-1)]  # +1 hold frame
+
+fig, ax = plt.subplots(figsize=(8.5, 5.0), dpi=50)
+im = ax.imshow(grid_clean, origin='lower', extent=[0, 2, 0, 0.75], aspect='auto',
+               cmap='viridis', vmin=2, vmax=8.4)
+fig.colorbar(im, ax=ax, label=r'$J^M$')
+line, = ax.plot([], [], 'w-', lw=2.5)
+dot, = ax.plot([], [], 'o', color='#ff4757', ms=10, mec='w')
+ax.set_xlabel(r'half-spread $\beta^0$'); ax.set_ylabel(r'signal skew $\beta^\alpha$')
+txt = ax.text(0.02, 0.97, '', transform=ax.transAxes, va='top', color='w', fontsize=12,
+              bbox=dict(boxstyle='round', fc='black', alpha=0.55, ec='none'))
+
+def update(fr):
+    si, i = frames[fr]; title, pts, lk, note = stages[si]
+    im.set_data(grid_leak if lk else grid_clean)
+    xs = [p[0] for p in pts[:i+1]]; ys = [p[1] for p in pts[:i+1]]
+    line.set_data(xs, ys); dot.set_data([xs[-1]], [ys[-1]])
+    jm, ji, un = (perf_leak if lk else performances)(xs[-1], ys[-1])
+    ax.set_title(title, fontsize=15)
+    txt.set_text(f"iter {i}:  β⁰={xs[-1]:.3f}  βᵅ={ys[-1]:.3f}\n"
+                 f"Jᴹ={jm:.3f} = uninformed {un:.2f} − Jᴵ {ji:.2f}\n{note}")
+    return line, dot, txt, im
+
+anim = FuncAnimation(fig, update, frames=len(frames), interval=220, blit=False)
+try:  # GIF for GitHub/README (JS players are stripped there); higher dpi than jshtml
+    fig.set_dpi(110); anim.save('optimisation_walkthrough.gif', writer=PillowWriter(fps=6))
+    fig.set_dpi(55); print('saved optimisation_walkthrough.gif')
+except Exception as e:
+    print('GIF save skipped:', e)
+html = anim.to_jshtml()
+plt.close(fig)
+HTML(html)
+
 sigmas = np.linspace(0,6,25)
 shadow = [optimise(s)[1]-optimise(s,with_signal=False)[1] for s in sigmas]
 b0_nosig = [optimise(s,with_signal=False)[0][0] for s in sigmas]
