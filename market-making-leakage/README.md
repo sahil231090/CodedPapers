@@ -1,0 +1,81 @@
+# Market making and informed trading: leakage of information
+
+Explained and simulated: Álvaro Cartea, Adrien Mathieu &
+Leandro Sánchez-Betancourt, *Market Making and Informed Trading:
+Leakage of Information and Adverse Selection* (SSRN 7808482,
+University of Oxford, December 2026).
+
+**Run it:** [Open in Colab](https://colab.research.google.com/drive/1w2wUMV59U3-FkMyEbDnpcLmRtO7Ndda0)
+— self-contained, no data download, seeded, ~40s run-all.
+**Read it rendered:**
+[market_making_leakage.html](https://htmlpreview.github.io/?https://github.com/sahil231090/CodedPapers/blob/main/market-making-leakage/market_making_leakage.html)
+
+This paper is **all theory** — a model, equilibrium
+characterisation, and numerical illustration at one chosen
+parameter set. There is no market data and nothing is calibrated
+to a real book, so this folder replicates the maths and the
+simulations rather than an empirical result.
+
+## The idea
+
+A monopolist market maker can pay to see the same drift signal
+α an informed trader trades on. Using it means skewing her
+quotes by β^α·α — but the skew is visible, so it leaks her
+information to him. The paper prices that trade-off (the
+*shadow price* of the signal):
+
+- **Inventory skew substitutes for information.** His buying
+  shorts her; skewing quotes against her inventory (β^Q) gives
+  him price impact without seeing α at all. With the signal,
+  the optimal half-spread roughly halves and β^Q shrinks.
+- **Leakage can make perfect information worthless.** The
+  noisier his own signal, the more he learns from her quotes.
+  In the limit where he has no private information, any
+  β^α > 0 creates the adverse selection she is avoiding, so
+  the optimal β^α = 0 and the shadow price is exactly zero.
+
+## Replication results vs the paper
+
+Clean case (β^Q = 0, no inventory penalties — closed form,
+Corollary 4.4, by quadrature):
+
+- Optimum (β⁰, β^α) = **(0.621, 0.307)**, J^M = 7.213 vs
+  5.885 without the signal, **shadow price 1.328**. The paper's
+  Table 1 gets 1.236 once β^Q is also optimised — the gap is
+  exactly the substitution effect. Their Table 2 point
+  (0.520, 0.313) sits only 0.17% below our J^M optimum: β⁰ is
+  on a flat ridge, β^α ≈ 0.31 is the pinned-down control.
+- **Table 2 leakage grid** (noisy signals, Kalman–Bucy
+  filters) by exact quadrature: shadow prices run ~0.05–0.10
+  below the paper's (mean diff −0.079; e.g. 1.307 vs 1.410 at
+  ε_I = ε_M = 0.5), β^α ≈ 0.31 matches, and the pattern
+  reproduces — including the ε_I = 3 non-monotonicity where a
+  noisier signal for her *raises* its value because it leaks
+  less (0.813 → 0.831 as ε_M goes 0.5 → 1).
+- **Zero-value limit** verified: baseline J^M = 8.312, best
+  forced β^α > 0 gives 7.212 — shadow price exactly 0.
+- **Inventory-skew Monte Carlo** (labelled approximation in
+  the notebook): β^Q = 0.191 without the signal recovers
+  J^M 5.91 → 6.34; with the signal β^Q adds only
+  7.48 → 7.55.
+- **What-if:** time-varying β^α(t) = A(t) would shut informed
+  trading down entirely (J^M = 8.312, shadow price
+  1.33 → 2.43) — the paper's constant-linear-quote restriction
+  is doing enormous work.
+
+## Contents
+
+- [`market_making_leakage.ipynb`](market_making_leakage.ipynb) —
+  the notebook: game, signal/price paths, quote knobs,
+  informed best response, FBSDE explainer, profit
+  decomposition and J^M contour, shadow price vs σ_α,
+  inventory-skew simulation, Kalman–Bucy filters, Table 2
+  grid diffed against the paper, zero-value limit, caveats.
+  Rendered: [`market_making_leakage.html`](market_making_leakage.html).
+- [`market_making_leakage.py`](market_making_leakage.py) — the
+  same computations as a standalone script.
+
+Caveats: monopolist market maker, no filtering of α from order
+flow, constant linear quotes. The mechanisms and comparative
+statics are the result; the magnitudes are artefacts of the
+chosen parameters.
