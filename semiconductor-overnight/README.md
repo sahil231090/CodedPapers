@@ -37,7 +37,7 @@ variant table are in the notebook and `variants_vs_paper.csv`.
   analytics notebook: paper step by step, trading-hours timeline,
   worked example, live regressions from the daily portfolio panel,
   graphs, and diff-vs-paper tables. Rendered:
-  [`semiconductor_overnight.html`](semiconductor_overnight.html).
+  [`semiconductor_overnight.html`](https://htmlpreview.github.io/?https://github.com/sahil231090/CodedPapers/blob/main/semiconductor-overnight/semiconductor_overnight.html).
 - [`DATA.md`](DATA.md) — where to download everything, how to build
   and validate it, traps (survivorship, split-adjusted screens,
   current-only GICS), licensing.
