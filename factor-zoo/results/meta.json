@@ -1,0 +1,67 @@
+{
+ "synthetic": {
+  "pca_top2_corr_weak": 0.192,
+  "rppca10_top2_corr_weak": 0.433,
+  "weak_pc_rank_by_variance": 10,
+  "kozak_b_weak_pc": 0.0498,
+  "kozak_b_median_noise_pc": 0.0086
+ },
+ "vw": {
+  "main_shape": [
+   760,
+   150
+  ],
+  "double_shape": [
+   760,
+   100
+  ],
+  "sample": [
+   196307,
+   202610
+  ],
+  "oos_span": [
+   200001,
+   202610,
+   322
+  ],
+  "spectrum": {
+   "T": 760,
+   "J": 150,
+   "mp_edge": 3.7559563538360505,
+   "sigma2_median_eig": 1.8006477929642024,
+   "n_above_mp": 37,
+   "cum_var_top1": 0.8172225274469361,
+   "cum_var_top5": 0.8992040610200883,
+   "cum_var_top7": 0.9081446656209181
+  }
+ },
+ "ew": {
+  "main_shape": [
+   760,
+   150
+  ],
+  "double_shape": [
+   760,
+   100
+  ],
+  "sample": [
+   196307,
+   202610
+  ],
+  "oos_span": [
+   200001,
+   202610,
+   322
+  ],
+  "spectrum": {
+   "T": 760,
+   "J": 150,
+   "mp_edge": 1.2528433734514963,
+   "sigma2_median_eig": 0.6006272285435976,
+   "n_above_mp": 35,
+   "cum_var_top1": 0.9152065558150266,
+   "cum_var_top5": 0.9687813627336902,
+   "cum_var_top7": 0.9728908477155195
+  }
+ }
+}
