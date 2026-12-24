@@ -1,0 +1,2 @@
+n_rows,n_stocks,dev_rows,test_rows,censored_share,median_T,median_theta,date_min,date_max
+140538,88,41088,99450,0.017119924860180213,11.0,0.05295257843807068,2012-01-03,2026-11-20
