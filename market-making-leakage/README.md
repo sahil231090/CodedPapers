@@ -78,6 +78,43 @@ Corollary 4.4, by quadrature):
   1.33 → 2.43) — the paper's constant-linear-quote restriction
   is doing enormous work.
 
+## Two-agent RL rebuild: co-training converges to the equilibrium
+
+[`market_making_leakage_nash.ipynb`](market_making_leakage_nash.ipynb)
+([Colab](https://colab.research.google.com/drive/1YourLgDwklsGinA1_9EzYxObOsP7uIzR),
+[rendered](https://htmlpreview.github.io/?https://github.com/sahil231090/CodedPapers/blob/main/market-making-leakage/market_making_leakage_nash.html))
+rebuilds the game as-is with both sides learning: the market
+maker agent commits constant $(\beta^0,\beta^\alpha,\beta^Q,\kappa)$
+($\kappa\ge\kappa_0$), the informed agent controls buy/sell
+speeds every step, alternating best response from away from the
+optimum. It converges to the theoretical clean-case equilibrium
+$(0.611,0.307,0,0.070)$ vs $(0.621,0.307,0,0.07)$, $J^M$ 7.22 vs
+7.213, Nash gap $\approx0$; $\kappa$ is pushed to its lower
+bound, rediscovering homogeneity. Two further regimes converge
+too: strong/persistent signal
+($\sigma_\alpha=7.5,\eta_\alpha=0.15$) learned
+$(1.25,0.305,0.001,0.07)$ vs theory $(1.266,0.308,0,0.07)$,
+Nash gap $-0.06$; weak/fast signal
+($\sigma_\alpha=3.5,\eta_\alpha=0.7$) learned
+$(0.12,0.303,0,0.07)$ vs $(0.134,0.302,0,0.07)$, gap $0.01$.
+
+Parameter sensitivity (theory, re-optimised per value):
+$\beta^{\alpha*}$ barely moves ($0.29$–$0.32$ across
+$\sigma_\alpha,\eta_\alpha,k_0,\tilde\sigma_Z,\kappa_0$;
+it is set by horizon $T$) while $\beta^{0*}$ absorbs
+everything — rising with signal strength/persistence, and
+hitting a corner at zero when uninformed flow is plentiful
+($\tilde\sigma_Z\gtrsim59$) or very spread-sensitive
+($k_0\gtrsim0.76$), where she gives the spread away and
+defends with skew alone.
+
+![J^M surface as sigma_alpha sweeps](jm_surface_sigma_alpha.gif)
+
+![Informed speed and quotes as eta_alpha sweeps](speed_quotes_eta_alpha.gif)
+
+![Co-training convergence, benchmark and cases A/B](convergence_cases.gif)
+
+
 ## Contents
 
 - [`market_making_leakage.ipynb`](market_making_leakage.ipynb) —
@@ -89,6 +126,18 @@ Corollary 4.4, by quadrature):
   Rendered: [`market_making_leakage.html`](market_making_leakage.html).
 - [`market_making_leakage.py`](market_making_leakage.py) — the
   same computations as a standalone script.
+- [`market_making_leakage_nash.ipynb`](market_making_leakage_nash.ipynb) —
+  two-agent RL rebuild (above), with parameter sensitivity,
+  two extra regimes and animations. Rendered:
+  [`market_making_leakage_nash.html`](market_making_leakage_nash.html).
+  Code: [`game.py`](game.py), [`train_nash.py`](train_nash.py),
+  [`run_cases.py`](run_cases.py), [`sensitivity.py`](sensitivity.py);
+  results: [`nash_results.json`](nash_results.json),
+  [`cases_results.json`](cases_results.json),
+  [`sensitivity.json`](sensitivity.json).
+- [`jm_surface_sigma_alpha.gif`](jm_surface_sigma_alpha.gif),
+  [`speed_quotes_eta_alpha.gif`](speed_quotes_eta_alpha.gif),
+  [`convergence_cases.gif`](convergence_cases.gif) — animations above.
 - [`optimisation_walkthrough.gif`](optimisation_walkthrough.gif) —
   the four-stage optimisation animation above (also §7b of the
   notebook as an interactive player in Colab).
