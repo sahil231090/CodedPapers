@@ -1,0 +1,51 @@
+# Factor Timing Portfolio Construction Based on Economic Similarity
+
+Replication of Angelos Fotopoulos (SSRN 7798779, December 2026).
+
+**Question.** Can you time the Fama–French five factors plus Momentum by
+asking "what did factors do after months whose macro state looked like
+today's?" — and choosing, each month, how narrow that historical
+neighbourhood should be?
+
+**Method in one paragraph.** Seven macro state variables (equity level,
+yield slope, oil, copper, T-bill, volatility, stock–bond correlation),
+12-month changes, rolling z-scores. For each candidate percentile
+p = 10…100, take the p% of historical months closest in Euclidean state
+distance (last 36 months excluded). A dynamic scan picks the smallest p
+whose next-month return distribution is still compatible with last month's
+realised return (directional membership p-value > α = 0.20), carries that
+p one month forward, and takes a ±1/0 position only if a Wilcoxon
+(non-parametric) or t-test (Normal) gate rejects at α = 0.20.
+Gross-normalised weights; long-only clips negatives; 20bp drift-adjusted
+costs for net returns.
+
+**Verdict: headline replicates.** Non-parametric long-short, gross,
+Jan 1985–Sep 2025: cumulative **961% / Sharpe 0.96** vs paper **1157% /
+1.03**; long-only 1071% vs 1234%; net of 20bp 645% vs 809%. Timing beats
+the equal-weight benchmark (376%/0.95 vs paper 378%/0.95) on cumulative
+return and Sharpe gross in all four evaluation periods, and on net
+cumulative in all four, long-short and long-only — the paper's claims.
+Magnitudes are ~80–85% of the paper full-sample and weaker from 2005
+(103% vs 190%). Static-percentile variants run stronger than the paper,
+Normal weaker — state-series reconstruction differences (FRED/OECD equity
+splice instead of Yahoo ^GSPC, bond-return duration, vol proxy) move the
+selections. α is fragile: α = 0.10 collapses cumulative return to 440%.
+The paper's "Average" strategy could not be pinned down and is flagged
+unresolved rather than replicated.
+
+## Files
+
+- [factor_timing.ipynb](factor_timing.ipynb) — executed teaching notebook:
+  intuition, dummy example, state construction, worked scan for one month,
+  all strategies, sensitivity, final table vs paper.
+- Rendered HTML:
+  [factor_timing.html](https://htmlpreview.github.io/?https://github.com/sahil231090/CodedPapers/blob/main/factor-timing/factor_timing.html)
+- [DATA.md](DATA.md) — public-fetch recipe (French FF5+Momentum, FRED state
+  variables, no Yahoo), construction, traps, licensing.
+- [RESULTS_exact.md](RESULTS_exact.md) — full exact-redo write-up.
+- `scripts/build_exact.py` — standalone public-fetch build.
+- `results/performance.csv` — derived performance table.
+
+Attribution: Fotopoulos (SSRN 7798779); Kenneth French data library; FRED
+(Federal Reserve Bank of St. Louis). Research replication, not investment
+advice.
