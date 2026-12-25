@@ -47,3 +47,21 @@ French vintages revise history slightly; our benchmark cumulative return is
 
 Licensing: French library and FRED series are public with attribution.
 Research replication, not investment advice.
+
+## Extension: JKP factors (`factor_timing_jkp.ipynb`, `scripts/build_jkp.py`)
+
+Same state variables and scan; timed assets are JKP characteristic factors.
+
+- JKP US equal-weighted monthly factor returns (153 factors):
+  `https://data.jkpfactors.com/public/%5Busa%5D_%5Ball_factors%5D_%5Bmonthly%5D_%5Bew%5D.zip`
+  Long-format CSV (`name, date, ret`); pivot to a month × factor panel.
+  All 153 factors are complete from the eligible-history start, so the
+  complete-case subset is the full set. Licence: CC BY-NC, attribution to
+  Jensen, Kelly & Pedersen (2023) / jkpfactors.com; raw data not redistributed.
+- Cluster labels: `factor_details.xlsx` from
+  `https://github.com/bkelly-lab/jkp-data/raw/main/src/jkp/data/resources/factor_details.xlsx`
+  (`abr_jkp` → `group`); parsed with openpyxl.
+- Evaluation Jan 1985–Sep 2025, identical to the FF replication.
+  Each JKP factor is already a long-short portfolio; 20bp costs apply to
+  factor-portfolio turnover only and understate stock-level implementation
+  costs. Characteristic signs/set embed publication hindsight.

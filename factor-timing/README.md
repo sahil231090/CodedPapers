@@ -49,3 +49,17 @@ unresolved rather than replicated.
 Attribution: Fotopoulos (SSRN 7798779); Kenneth French data library; FRED
 (Federal Reserve Bank of St. Louis). Research replication, not investment
 advice.
+
+## Extension: timing JKP factors
+
+- [factor_timing_jkp.ipynb](factor_timing_jkp.ipynb) — same scan applied to
+  the 153 JKP equal-weighted US characteristic factors. Timing raises
+  cumulative return (non-parametric LS gross 668% vs EW 496%; net 519% vs
+  490%) but lowers Sharpe (1.02 vs 1.23 gross; 0.92 vs 1.22 net), because
+  gross-normalisation concentrates an already-diversified benchmark
+  (vol 5.0% vs 3.6%). Per-factor Sharpe improves for only ~14% of factors;
+  Intangibles is the one cluster with a material Sharpe gain. Rendered:
+  [factor_timing_jkp.html](https://htmlpreview.github.io/?https://github.com/sahil231090/CodedPapers/blob/main/factor-timing/factor_timing_jkp.html)
+- `scripts/build_jkp.py` — standalone public-fetch build (JKP + FRED).
+- `results/performance_jkp.csv`, `results/per_factor_jkp.csv`,
+  `results/cluster_jkp.csv`, `results/sensitivity_jkp.csv` — derived tables.
