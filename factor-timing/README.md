@@ -60,6 +60,15 @@ advice.
   (vol 5.0% vs 3.6%). Per-factor Sharpe improves for only ~14% of factors;
   Intangibles is the one cluster with a material Sharpe gain. Rendered:
   [factor_timing_jkp.html](https://htmlpreview.github.io/?https://github.com/sahil231090/CodedPapers/blob/main/factor-timing/factor_timing_jkp.html)
-- `scripts/build_jkp.py` — standalone public-fetch build (JKP + FRED).
+- Static-percentile follow-up (same notebook, §8): fixed p, no gate.
+  Static p=40 LS 505% / Sharpe 1.09 gross (475% / 1.06 net), LO 729% /
+  1.20 gross — still below EW Sharpe 1.23, and no grid point
+  (p = 10/20/40/60/100) beats it full-sample. Turnover is far lower
+  (0.04/month vs 0.22 for the scan) and per-factor Sharpe improves for
+  23% of factors vs 14%. The FF static p=40 Sharpe gain (1.10 vs EW 0.95)
+  does not generalise to the broad factor set.
+- `scripts/build_jkp.py`, `scripts/build_jkp_static.py` — standalone
+  public-fetch builds (JKP + FRED).
 - `results/performance_jkp.csv`, `results/per_factor_jkp.csv`,
-  `results/cluster_jkp.csv`, `results/sensitivity_jkp.csv` — derived tables.
+  `results/cluster_jkp.csv`, `results/sensitivity_jkp.csv`,
+  `results/performance_jkp_static.csv` — derived tables.
