@@ -100,71 +100,58 @@ Corollary 4.4, by quadrature):
   PnL is heavily right-skewed (median 0.15 vs mean 0.43).
   Standalone: [`pnl_3x3.py`](pnl_3x3.py).
 
-## Two-agent RL rebuild: co-training converges to the equilibrium
+## Three notebooks
 
-[`market_making_leakage_nash.ipynb`](market_making_leakage_nash.ipynb)
-([Colab](https://colab.research.google.com/drive/1YourLgDwklsGinA1_9EzYxObOsP7uIzR),
-[rendered](https://htmlpreview.github.io/?https://github.com/sahil231090/CodedPapers/blob/main/market-making-leakage/market_making_leakage_nash.html))
-rebuilds the game as-is with both sides learning: the market
-maker agent commits constant $(\beta^0,\beta^\alpha,\beta^Q,\kappa)$
-($\kappa\ge\kappa_0$), the informed agent controls buy/sell
-speeds every step, alternating best response from away from the
-optimum. It converges to the theoretical clean-case equilibrium
-$(0.611,0.307,0,0.070)$ vs $(0.621,0.307,0,0.07)$, $J^M$ 7.22 vs
-7.213, Nash gap $\approx0$; $\kappa$ is pushed to its lower
-bound, rediscovering homogeneity. Two further regimes converge
-too: strong/persistent signal
-($\sigma_\alpha=7.5,\eta_\alpha=0.15$) learned
-$(1.25,0.305,0.001,0.07)$ vs theory $(1.266,0.308,0,0.07)$,
-Nash gap $-0.06$; weak/fast signal
-($\sigma_\alpha=3.5,\eta_\alpha=0.7$) learned
-$(0.12,0.303,0,0.07)$ vs $(0.134,0.302,0,0.07)$, gap $0.01$.
-
-Parameter sensitivity (theory, re-optimised per value):
-$\beta^{\alpha*}$ barely moves ($0.29$–$0.32$ across
-$\sigma_\alpha,\eta_\alpha,k_0,\tilde\sigma_Z,\kappa_0$;
-it is set by horizon $T$) while $\beta^{0*}$ absorbs
-everything — rising with signal strength/persistence, and
-hitting a corner at zero when uninformed flow is plentiful
-($\tilde\sigma_Z\gtrsim59$) or very spread-sensitive
-($k_0\gtrsim0.76$), where she gives the spread away and
-defends with skew alone.
+1. **Theory** — [`market_making_leakage.ipynb`](market_making_leakage.ipynb)
+   ([Colab](https://colab.research.google.com/drive/1w2wUMV59U3-FkMyEbDnpcLmRtO7Ndda0),
+   [rendered](https://htmlpreview.github.io/?https://github.com/sahil231090/CodedPapers/blob/main/market-making-leakage/market_making_leakage.html)):
+   the paper as-is, explained and simulated (above).
+2. **Gradient-descent numerics** — [`market_making_gradient.ipynb`](market_making_gradient.ipynb)
+   ([Colab](https://colab.research.google.com/drive/1O1eSZD0e7XWTSTUYcHIBkkvf3ZP1HJi0),
+   [rendered](https://htmlpreview.github.io/?https://github.com/sahil231090/CodedPapers/blob/main/market-making-leakage/market_making_gradient.html)):
+   no RL needed for the paper's constant-parameter game — the informed
+   best response is closed-form, leaving a smooth strictly-concave
+   two-variable quadrature objective. Nelder–Mead / gradient / Adam /
+   L-BFGS-B from far starts all land on
+   $(\beta^0,\beta^\alpha)=(0.621,0.307)$, $J^M=7.213$;
+   alternating best response converges in 12 rounds (naive simultaneous
+   best response diverges — shown); parameter sensitivity and the two
+   extra regimes (strong/persistent, weak/fast) recomputed by
+   re-optimisation. $\beta^{\alpha*}$ barely moves (0.29–0.32);
+   $\beta^{0*}$ absorbs everything, hitting a zero corner when
+   uninformed flow is plentiful or very spread-sensitive.
+3. **Two-agent RL** — [`market_making_rl.ipynb`](market_making_rl.ipynb)
+   ([Colab](https://colab.research.google.com/drive/1fAiWdFJqiny0KBOkHUEZyCnmaIltBl6X),
+   [rendered](https://htmlpreview.github.io/?https://github.com/sahil231090/CodedPapers/blob/main/market-making-leakage/market_making_rl.html)):
+   maker + informed both learning (uninformed flow exogenous),
+   comparing SPSA alternating best response, PPO and SAC under
+   intraday-block and state-dependent policies. Flexible makers shut
+   the informed out ($J^I$ 0.02–0.17 vs 0.43 theory, share 4–8%).
+   Block rankings are dominated by a $Z$-variance build/harvest cycle
+   (SPSA-block $J^M=13.83$) — a formulation exploit of jumping
+   parameters while uninformed volatility adjusts through its OU
+   state, verified by independent cash+MTM audit and explained in the
+   notebook. Cleanest economic result: SPSA state-dependent,
+   $J^M=8.03$, $J^I=0.019$. SAC state-dependent fails outright
+   ($J^M=1.53$).
 
 ![J^M surface as sigma_alpha sweeps](jm_surface_sigma_alpha.gif)
 
 ![Informed speed and quotes as eta_alpha sweeps](speed_quotes_eta_alpha.gif)
 
-![Co-training convergence, benchmark and cases A/B](convergence_cases.gif)
-
-
 ## Contents
 
-- [`market_making_leakage.ipynb`](market_making_leakage.ipynb) —
-  the notebook: game, signal/price paths, quote knobs,
-  informed best response, FBSDE explainer, profit
-  decomposition and J^M contour, shadow price vs σ_α,
-  inventory-skew simulation, Kalman–Bucy filters, Table 2
-  grid diffed against the paper, zero-value limit, caveats.
-  Rendered: [`market_making_leakage.html`](market_making_leakage.html).
-- [`market_making_leakage.py`](market_making_leakage.py) — the
-  same computations as a standalone script.
-- [`market_making_leakage_nash.ipynb`](market_making_leakage_nash.ipynb) —
-  two-agent RL rebuild (above), with parameter sensitivity,
-  two extra regimes and animations. Rendered:
-  [`market_making_leakage_nash.html`](market_making_leakage_nash.html).
-  Code: [`game.py`](game.py), [`train_nash.py`](train_nash.py),
-  [`run_cases.py`](run_cases.py), [`sensitivity.py`](sensitivity.py);
-  results: [`nash_results.json`](nash_results.json),
-  [`cases_results.json`](cases_results.json),
-  [`sensitivity.json`](sensitivity.json).
-- [`jm_surface_sigma_alpha.gif`](jm_surface_sigma_alpha.gif),
-  [`speed_quotes_eta_alpha.gif`](speed_quotes_eta_alpha.gif),
-  [`convergence_cases.gif`](convergence_cases.gif) — animations above.
-- [`optimisation_walkthrough.gif`](optimisation_walkthrough.gif) —
-  the four-stage optimisation animation above (also §7b of the
-  notebook as an interactive player in Colab).
+- `market_making_leakage.ipynb` / `.html` / `.py` — theory notebook,
+  rendered HTML, standalone script; `flow_mix.py`, `pnl_3x3.py`.
+- `market_making_gradient.ipynb` / `.html` / `.py` — gradient-descent
+  numerics; `gradient_results.json`, `gradient_sensitivity.csv`,
+  `gradient_cases.csv`, `gradient_starts.csv`.
+- `market_making_rl.ipynb` / `.html`, `rl_experiment.py` — two-agent
+  RL comparison; `rl_results.csv`, `rl_audit_results.csv`.
+- `optimisation_walkthrough.gif`, `jm_surface_sigma_alpha.gif`,
+  `speed_quotes_eta_alpha.gif` — animations.
 
 Caveats: monopolist market maker, no filtering of α from order
-flow, constant linear quotes. The mechanisms and comparative
-statics are the result; the magnitudes are artefacts of the
-chosen parameters.
+flow, constant linear quotes in the paper itself. The mechanisms and
+comparative statics are the result; the magnitudes are artefacts of
+the chosen parameters.
