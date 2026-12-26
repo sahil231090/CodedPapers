@@ -1,0 +1,154 @@
+abr_jkp,name_new,cite,Year,SampleStartYear,SampleEndYear,group,direction
+age,Firm age,Jiang Lee and Zhang (2005),2005.0,1965,2001,INTANGIBLES,-1.0
+aliq_at,Liquidity of book assets,Ortiz-Molina and Phillips (2014),2014.0,1984,2006,INTANGIBLES,-1.0
+aliq_mat,Liquidity of market assets,Ortiz-Molina and Phillips (2014),2014.0,1984,2006,INTANGIBLES,-1.0
+ami_126d,Amihud Measure,Amihud (2002),2002.0,1964,1997,TRADING FRICTIONS,1.0
+at_be,Book leverage,Fama and French (1992),1992.0,1963,1990,Profitability,-1.0
+at_gr1,Asset Growth,Cooper Gulen and Schill (2008),2008.0,1968,2003,INVESTMENT,-1.0
+at_me,Assets-to-market,Fama and French (1992),1992.0,1963,1990,VALUE,1.0
+at_turnover,Capital turnover,Haugen and Baker (1996),1996.0,1979,1993,Profitability,1.0
+be_gr1a,Change in common equity,Richardson et al. (2005),2005.0,1962,2001,INVESTMENT,-1.0
+be_me,Book-to-market equity,Rosenberg Reid and Lanstein (1985),1985.0,1973,1984,VALUE,1.0
+beta_60m,Market Beta,Fama and MacBeth (1973),1973.0,1935,1968,TRADING FRICTIONS,-1.0
+beta_dimson_21d,Dimson beta,Dimson (1979),1979.0,1955,1974,TRADING FRICTIONS,-1.0
+betabab_1260d,Frazzini-Pedersen market beta,Frazzini and Pedersen (2014),2014.0,1926,2012,TRADING FRICTIONS,-1.0
+betadown_252d,Downside beta,Ang Chen and Xing (2006),2006.0,1963,2001,TRADING FRICTIONS,-1.0
+bev_mev,Book-to-market enterprise value,Penman Richardson and Tuna (2007),2007.0,1962,2001,VALUE,1.0
+bidaskhl_21d,The high-low bid-ask spread,Corwin and Schultz (2012),2012.0,1927,2006,TRADING FRICTIONS,1.0
+capex_abn,Abnormal corporate investment,Titman Wei and Xie (2004),2004.0,1973,1996,INVESTMENT,-1.0
+capx_gr1,CAPEX growth (1 year),Xie (2001),2001.0,1971,1992,INVESTMENT,-1.0
+capx_gr2,CAPEX growth (2 years),Anderson and Garcia-Feijoo (2006),2006.0,1976,1998,INVESTMENT,-1.0
+capx_gr3,CAPEX growth (3 years),Anderson and Garcia-Feijoo (2006),2006.0,1976,1998,INVESTMENT,-1.0
+cash_at,Cash-to-assets,Palazzo (2012),2012.0,1972,2009,INTANGIBLES,1.0
+chcsho_12m,Net stock issues,Pontiff and Woodgate (2008),2008.0,1970,2003,INVESTMENT,-1.0
+coa_gr1a,Change in current operating assets,Richardson et al. (2005),2005.0,1962,2001,INVESTMENT,-1.0
+col_gr1a,Change in current operating liabilities,Richardson et al. (2005),2005.0,1962,2001,INVESTMENT,-1.0
+cop_at,Cash-based operating profits-to-book assets,,,1967,2016,Profitability,1.0
+cop_atl1,Cash-based operating profits-to-lagged book assets,Ball et al. (2016),2016.0,1963,2014,Profitability,1.0
+corr_1260d,Market correlation,"Assness, Frazzini, Gormsen, Pedersen (2020)",2020.0,1925,2015,NEW,-1.0
+coskew_21d,Coskewness,Harvey and Siddique (2000),2000.0,1963,1993,TRADING FRICTIONS,-1.0
+cowc_gr1a,Change in current operating working capital,Richardson et al. (2005),2005.0,1962,2001,INVESTMENT,-1.0
+dbnetis_at,Net debt issuance,Bradshaw Richardson and Sloan (2006),2006.0,1971,2000,INVESTMENT,-1.0
+debt_gr3,Growth in book debt (3 years),Lyandres Sun and Zhang (2008),2008.0,1970,2005,INVESTMENT,-1.0
+debt_me,Debt-to-market,Bhandari (1988),1988.0,1948,1979,VALUE,1.0
+dgp_dsale,Change gross margin minus change sales,Abarbanell and Bushee (1998),1998.0,1974,1988,INTANGIBLES,1.0
+div12m_me,Dividend yield,Litzenberger and Ramaswamy (1979),1979.0,1940,1980,VALUE,1.0
+dolvol_126d,Dollar trading volume,Brennan Chordia and Subrahmanyam (1998),1998.0,1966,1995,TRADING FRICTIONS,-1.0
+dolvol_var_126d,Coefficient of variation for dollar trading volume,Chordia Subrahmanyam and Anshuman (2001),2001.0,1966,1995,TRADING FRICTIONS,-1.0
+dsale_dinv,Change sales minus change Inventory,Abarbanell and Bushee (1998),1998.0,1974,1988,INTANGIBLES,1.0
+dsale_drec,Change sales minus change receivables,Abarbanell and Bushee (1998),1998.0,1974,1988,INTANGIBLES,-1.0
+dsale_dsga,Change sales minus change SG&A,Abarbanell and Bushee (1998),1998.0,1974,1988,INTANGIBLES,1.0
+earnings_variability,Earnings variability,Francis et al. (2004),2004.0,1975,2001,INTANGIBLES,-1.0
+ebit_bev,Return on net operating assets,Soliman (2008),2008.0,1984,2002,Profitability,1.0
+ebit_sale,Profit margin,Soliman (2008),2008.0,1984,2002,Profitability,1.0
+ebitda_mev,Ebitda-to-market enterprise value,Loughran and Wellman (2011),2011.0,1963,2009,VALUE,1.0
+emp_gr1,Hiring rate,Belo Lin and Bazdresch (2014),2014.0,1965,2010,INTANGIBLES,-1.0
+eq_dur,Equity duration,Dechow Sloan and Soliman (2004),2004.0,1962,1998,VALUE,-1.0
+eqnetis_at,Net equity issuance,Bradshaw Richardson and Sloan (2006),2006.0,1971,2000,INVESTMENT,-1.0
+eqnpo_12m,Equity net payout,Daniel and Titman (2006),2006.0,1968,2003,INVESTMENT,1.0
+eqnpo_me,Net payout yield,Boudoukh et al. (2007),2007.0,1984,2003,VALUE,1.0
+eqpo_me,Payout yield,Boudoukh et al. (2007),2007.0,1984,2003,VALUE,1.0
+f_score,Pitroski F-score,Piotroski (2000),2000.0,1976,1996,Profitability,1.0
+fcf_me,Free cash flow-to-price,Lakonishok Shleifer and Vishny (1994),1994.0,1963,1990,VALUE,1.0
+fnl_gr1a,Change in financial liabilities,Richardson et al. (2005),2005.0,1962,2001,INVESTMENT,-1.0
+gp_at,Gross profits-to-assets,Novy-Marx (2013),2013.0,1963,2010,Profitability,1.0
+gp_atl1,Gross profits-to-lagged assets,,,1967,2016,Profitability,1.0
+inv_gr1,Inventory growth,Belo and Lin (2011),2011.0,1965,2009,INVESTMENT,-1.0
+inv_gr1a,Inventory change,Thomas and Zhang (2002),2002.0,1970,1997,INVESTMENT,-1.0
+iskew_capm_21d,Idiosyncratic skewness from the CAPM,,,1967,2016,TRADING FRICTIONS,-1.0
+iskew_ff3_21d,Idiosyncratic skewness from the Fama-French 3-factor model,Bali Engle and Murray (2016),2016.0,1925,2012,TRADING FRICTIONS,-1.0
+iskew_hxz4_21d,Idiosyncratic skewness from the q-factor model,,,1967,2016,TRADING FRICTIONS,-1.0
+ival_me,Intrinsic value-to-market,Frankel and Lee (1998),1998.0,1975,1993,VALUE,1.0
+ivol_capm_21d,Idiosyncratic volatility from the CAPM (21 days),,,1967,2016,TRADING FRICTIONS,-1.0
+ivol_capm_252d,Idiosyncratic volatility from the CAPM (252 days),Ali Hwang and Trombley (2003),2003.0,1976,1997,TRADING FRICTIONS,-1.0
+ivol_ff3_21d,Idiosyncratic volatility from the Fama-French 3-factor model,Ang et al. (2006),2006.0,1963,2000,TRADING FRICTIONS,-1.0
+ivol_hxz4_21d,Idiosyncratic volatility from the q-factor model,,,1967,2016,TRADING FRICTIONS,-1.0
+kz_index,Kaplan-Zingales index,Lamont Polk and Saa-Requejo (2001),2001.0,1968,1995,INTANGIBLES,1.0
+lnoa_gr1a,Change in long-term net operating assets,Fairfield Whisenant and Yohn (2003),2003.0,1964,1993,INVESTMENT,-1.0
+lti_gr1a,Change in long-term investments,Richardson et al. (2005),2005.0,1962,2001,INVESTMENT,-1.0
+market_equity,Market Equity,Banz (1981),1981.0,1926,1975,TRADING FRICTIONS,-1.0
+mispricing_mgmt,Mispricing factor: Management,Stambaugh and Yuan (2016),2016.0,1967,2013,NEW,1.0
+mispricing_perf,Mispricing factor: Performance,Stambaugh and Yuan (2016),2016.0,1967,2013,NEW,1.0
+ncoa_gr1a,Change in noncurrent operating assets,Richardson et al. (2005),2005.0,1962,2001,INVESTMENT,-1.0
+ncol_gr1a,Change in noncurrent operating liabilities,Richardson et al. (2005),2005.0,1962,2001,INVESTMENT,-1.0
+netdebt_me,Net debt-to-price,Penman Richardson and Tuna (2007),2007.0,1962,2001,VALUE,-1.0
+netis_at,Net total issuance,Bradshaw Richardson and Sloan (2006),2006.0,1971,2000,INVESTMENT,-1.0
+nfna_gr1a,Change in net financial assets,Richardson et al. (2005),2005.0,1962,2001,INVESTMENT,1.0
+ni_ar1,Earnings persistence,Francis et al. (2004),2004.0,1975,2001,INTANGIBLES,1.0
+ni_be,Return on equity,Haugen and Baker (1996),1996.0,1979,1993,NEW,1.0
+ni_inc8q,Number of consecutive quarters with earnings increases,Barth Elliott and Finn (1999),1999.0,1982,1992,Momentum,1.0
+ni_ivol,Earnings volatility,Francis et al. (2004),2004.0,1975,2001,INTANGIBLES,1.0
+ni_me,Earnings-to-price,Basu (1983),1983.0,1963,1979,VALUE,1.0
+niq_at,Quarterly return on assets,Balakrishnan Bartov and Faurel (2010),2010.0,1976,2005,Profitability,1.0
+niq_at_chg1,Change in quarterly return on assets,,,1972,2016,Profitability,1.0
+niq_be,Quarterly return on equity,Hou Xue and Zhang (2015),2015.0,1972,2012,Profitability,1.0
+niq_be_chg1,Change in quarterly return on equity,,,1967,2016,Profitability,1.0
+niq_su,Standardized earnings surprise,Foster Olsen and Shevlin (1984),1984.0,1974,1981,Momentum,1.0
+nncoa_gr1a,Change in net noncurrent operating assets,Richardson et al. (2005),2005.0,1962,2001,INVESTMENT,-1.0
+noa_at,Net operating assets,Hirshleifer et al. (2004),2004.0,1964,2002,INVESTMENT,-1.0
+noa_gr1a,Change in net operating assets,Hirshleifer et al. (2004),2004.0,1964,2002,INVESTMENT,-1.0
+o_score,Ohlson O-score,Dichev (1998),1998.0,1981,1995,Profitability,-1.0
+oaccruals_at,Operating accruals,Sloan (1996),1996.0,1962,1991,INVESTMENT,-1.0
+oaccruals_ni,Percent operating accruals,Hafzalla Lundholm and Van Winkle (2011),2011.0,1989,2008,INVESTMENT,-1.0
+ocf_at,Operating cash flow to assets,"Bouchard, Krüger, Landier and Thesmar (2019)",2019.0,1990,2015,NEW,1.0
+ocf_at_chg1,Change in operating cash flow to assets,"Bouchard, Krüger, Landier and Thesmar (2019)",2019.0,1990,2015,NEW,1.0
+ocf_me,Operating cash flow-to-market,Desai Rajgopal and Venkatachalam (2004),2004.0,1973,1997,VALUE,1.0
+ocfq_saleq_std,Cash flow volatility,Huang (2009),2009.0,1980,2004,INTANGIBLES,-1.0
+op_at,Operating profits-to-book assets,,,1963,2013,Profitability,1.0
+op_atl1,Operating profits-to-lagged book assets,Ball et al. (2016),2016.0,1963,2014,Profitability,1.0
+ope_be,Operating profits-to-book equity,Fama and French (2015),2015.0,1963,2013,Profitability,1.0
+ope_bel1,Operating profits-to-lagged book equity,,,1967,2016,Profitability,1.0
+opex_at,Operating leverage,Novy-Marx (2011),2011.0,1963,2008,INTANGIBLES,1.0
+pi_nix,Taxable income-to-book income,Lev and Nissim (2004),2004.0,1973,2000,Profitability,1.0
+ppeinv_gr1a,Change PPE and Inventory,Lyandres Sun and Zhang (2008),2008.0,1970,2005,INVESTMENT,-1.0
+prc,Price per share,Miller and Scholes (1982),1982.0,1940,1978,TRADING FRICTIONS,-1.0
+prc_highprc_252d,Current price to high price over last year,George and Hwang (2004),2004.0,1963,2001,Momentum,1.0
+qmj,Quality minus Junk: Composite,"Assness, Frazzini and Pedersen (2018)",2018.0,1957,2016,NEW,1.0
+qmj_growth,Quality minus Junk: Growth,"Assness, Frazzini and Pedersen (2018)",2018.0,1957,2016,NEW,1.0
+qmj_prof,Quality minus Junk: Profitability,"Assness, Frazzini and Pedersen (2018)",2018.0,1957,2016,NEW,1.0
+qmj_safety,Quality minus Junk: Safety,"Assness, Frazzini and Pedersen (2018)",2018.0,1957,2016,NEW,1.0
+rd5_at,R&D capital-to-book assets,Li (2011),2011.0,1952,2004,INTANGIBLES,1.0
+rd_me,R&D-to-market,Chan Lakonishok and Sougiannis (2001),2001.0,1975,1995,INTANGIBLES,1.0
+rd_sale,R&D-to-sales,Chan Lakonishok and Sougiannis (2001),2001.0,1975,1995,INTANGIBLES,1.0
+resff3_12_1,Residual momentum t-12 to t-1,Blitz Huij and Martens (2011),2011.0,1930,2009,Momentum,1.0
+resff3_6_1,Residual momentum t-6 to t-1,Blitz Huij and Martens (2011),2011.0,1930,2009,Momentum,1.0
+ret_12_1,Price momentum t-12 to t-1,Jegadeesh and Titman (1993),1993.0,1965,1989,Momentum,1.0
+ret_12_7,Price momentum t-12 to t-7,Novy-Marx (2012),2012.0,1925,2010,NEW,1.0
+ret_1_0,Short-term reversal,Jegadeesh (1990),1990.0,1929,1982,TRADING FRICTIONS,-1.0
+ret_3_1,Price momentum t-3 to t-1,Jegedeesh and Titman (1993),1993.0,1965,1989,NEW,1.0
+ret_60_12,Long-term reversal,De Bondt and Thaler (1985),1985.0,1926,1982,VALUE,-1.0
+ret_6_1,Price momentum t-6 to t-1,Jegadeesh and Titman (1993),1993.0,1965,1989,Momentum,1.0
+ret_9_1,Price momentum t-9 to t-1,Jegedeesh and Titman (1993),1993.0,1965,1989,NEW,1.0
+rmax1_21d,Maximum daily return,Bali Cakici and Whitelaw (2011),2011.0,1962,2005,TRADING FRICTIONS,-1.0
+rmax5_21d,Highest 5 days of return,"Bali, Brown, Murray and Tang (2017)",2017.0,1993,2012,NEW,-1.0
+rmax5_rvol_21d,Highest 5 days of return scaled by volatility,"Assness, Frazzini, Gormsen, Pedersen (2020)",2020.0,1925,2015,NEW,-1.0
+rskew_21d,Total skewness,Bali Engle and Murray (2016),2016.0,1925,2012,TRADING FRICTIONS,-1.0
+rvol_21d,Return volatility,Ang et al. (2006),2006.0,1963,2000,TRADING FRICTIONS,-1.0
+sale_bev,Asset turnover,Soliman (2008),2008.0,1984,2002,Profitability,1.0
+sale_emp_gr1,Labor force efficiency,Abarbanell and Bushee (1998),1998.0,1974,1988,INTANGIBLES,1.0
+sale_gr1,Sales Growth (1 year),Lakonishok Shleifer and Vishny (1994),1994.0,1968,1989,VALUE,-1.0
+sale_gr3,Sales Growth (3 years),Lakonishok Shleifer and Vishny (1994),1994.0,1968,1989,VALUE,-1.0
+sale_me,Sales-to-market,Barbee Mukherji and Raines (1996),1996.0,1979,1991,VALUE,1.0
+saleq_gr1,Sales growth (1 quarter),,,1967,2016,Profitability,-1.0
+saleq_su,Standardized Revenue surprise,Jegadeesh and Livnat (2006),2006.0,1987,2003,Momentum,1.0
+seas_11_15an,"Years 11-15 lagged returns, annual",Heston and Sadka (2008),2008.0,1965,2002,INTANGIBLES,1.0
+seas_11_15na,"Years 11-15 lagged returns, nonannual",Heston and Sadka (2008),2008.0,1965,2002,INTANGIBLES,-1.0
+seas_16_20an,"Years 16-20 lagged returns, annual",Heston and Sadka (2008),2008.0,1965,2002,INTANGIBLES,1.0
+seas_16_20na,"Years 16-20 lagged returns, nonannual",Heston and Sadka (2008),2008.0,1965,2002,INTANGIBLES,-1.0
+seas_1_1an,"Year 1-lagged return, annual",Heston and Sadka (2008),2008.0,1965,2002,INTANGIBLES,1.0
+seas_1_1na,"Year 1-lagged return, nonannual",Heston and Sadka (2008),2008.0,1965,2002,INTANGIBLES,1.0
+seas_2_5an,"Years 2-5 lagged returns, annual",Heston and Sadka (2008),2008.0,1965,2002,INTANGIBLES,1.0
+seas_2_5na,"Years 2-5 lagged returns, nonannual",Heston and Sadka (2008),2008.0,1965,2002,INTANGIBLES,-1.0
+seas_6_10an,"Years 6-10 lagged returns, annual",Heston and Sadka (2008),2008.0,1965,2002,INTANGIBLES,1.0
+seas_6_10na,"Years 6-10 lagged returns, nonannual",Heston and Sadka (2008),2008.0,1965,2002,INTANGIBLES,-1.0
+sti_gr1a,Change in short-term investments,Richardson et al. (2005),2005.0,1962,2001,INVESTMENT,1.0
+taccruals_at,Total accruals,Richardson et al. (2005),2005.0,1962,2001,INVESTMENT,-1.0
+taccruals_ni,Percent total accruals,Hafzalla Lundholm and Van Winkle (2011),2011.0,1989,2008,INVESTMENT,-1.0
+tangibility,Asset tangibility,Hahn and Lee (2009),2009.0,1973,2001,INTANGIBLES,1.0
+tax_gr1a,Tax expense surprise,Thomas and Zhang (2011),2011.0,1977,2006,Momentum,1.0
+turnover_126d,Share turnover,Datar Naik and Radcliffe (1998),1998.0,1963,1991,TRADING FRICTIONS,-1.0
+turnover_var_126d,Coefficient of variation for share turnover,Chordia Subrahmanyam and Anshuman (2001),2001.0,1966,1995,TRADING FRICTIONS,-1.0
+z_score,Altman Z-score,Dichev (1998),1998.0,1981,1995,Profitability,1.0
+zero_trades_126d,Number of zero trades with turnover as tiebreaker (6 months),Liu (2006),2006.0,1963,2003,TRADING FRICTIONS,1.0
+zero_trades_21d,Number of zero trades with turnover as tiebreaker (1 month),Liu (2006),2006.0,1963,2003,TRADING FRICTIONS,1.0
+zero_trades_252d,Number of zero trades with turnover as tiebreaker (12 months),Liu (2006),2006.0,1963,2003,TRADING FRICTIONS,1.0

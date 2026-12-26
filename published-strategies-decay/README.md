@@ -43,8 +43,16 @@ controls and one liquidity-screen check are not fully pinned; see
   stacked, staggered-timing bias), figures, final table vs paper.
 - Rendered HTML:
   [published_strategies_decay.html](https://htmlpreview.github.io/?https://github.com/sahil231090/CodedPapers/blob/main/published-strategies-decay/published_strategies_decay.html)
-- [DATA.md](DATA.md) — public-fetch recipe (OSAP via `openassetpricing`),
-  construction, traps, licensing.
+- [published_strategies_decay_jkp.ipynb](published_strategies_decay_jkp.ipynb) —
+  extension notebook: same estimator on 142/153 JKP factors with
+  publication dates from JKP's `factor_details.xlsx`. Decay −35% scaled
+  (vs OSAP −55%), no fall between sample end and publication, month-FE
+  −0.06 / stacked −0.07. Rendered HTML:
+  [published_strategies_decay_jkp.html](https://htmlpreview.github.io/?https://github.com/sahil231090/CodedPapers/blob/main/published-strategies-decay/published_strategies_decay_jkp.html)
+- [DATA.md](DATA.md) — public-fetch recipe (OSAP via `openassetpricing`;
+  JKP extension section), construction, traps, licensing.
+- [RESULTS_jkp.md](RESULTS_jkp.md) — JKP extension write-up;
+  `scripts/build_jkp_extension.py`, `results/jkp_*` derived tables.
 - [RESULTS_phase1.md](RESULTS_phase1.md) — full replication write-up.
 - `scripts/build_phase1.py` — standalone public-fetch build.
 - `results/table2_summary.csv`, `results/fig1_event_sample_end.csv` —

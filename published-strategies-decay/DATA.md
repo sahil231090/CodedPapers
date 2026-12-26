@@ -68,3 +68,32 @@ sample-end version cohorts ≤ 2006 with still-in-sample controls.
   are signed (negative = fall).
 
 Research replication, not investment advice.
+
+## Extension: JKP factors (`published_strategies_decay_jkp.ipynb`)
+
+Same estimator, Jensen–Kelly–Pedersen factor library instead of OSAP.
+
+- Factor returns (153 US equal-weighted monthly LS factors, decimals):
+  `https://data.jkpfactors.com/public/%5Busa%5D_%5Ball_factors%5D_%5Bmonthly%5D_%5Bew%5D.zip`
+  Long-format CSV (`name, date, ret, …`); pivot to month × factor.
+  Licence CC BY-NC, attribution to Jensen, Kelly & Pedersen (2023) /
+  jkpfactors.com; raw data not redistributed.
+- Publication mapping: `factor_details.xlsx` from
+  `https://github.com/bkelly-lab/jkp-data/raw/main/src/jkp/data/resources/factor_details.xlsx`
+  — `abr_jkp` (all 153 factors), `cite` (original paper; year extracted),
+  `in-sample period` (original sample window, inherited from the
+  Hou–Xue–Zhang catalogue), `group`, `direction`.
+- **Match rate 142/153 (92.8%)** with a citation year. The 11 without
+  (`niq_be_chg1`, `niq_at_chg1`, `gp_atl1`, `ope_bel1`, `op_at`, `cop_at`,
+  `saleq_gr1`, `ivol_capm_21d`, `ivol_hxz4_21d`, `iskew_capm_21d`,
+  `iskew_hxz4_21d`) are lagged-denominator/change variants; excluded from
+  the primary sample, no date invented. Full audit table:
+  `results/jkp_mapping_audit.csv`.
+- Period rules identical to OSAP above. One factor (`div12m_me`, pub 1979,
+  sample to 1980) has publication before sample end: post-sample window
+  empty, post-publication starts after sample end.
+- Traps: JKP returns are decimals (×100 for %/month); signs are fixed by
+  predicted direction and the factor set is the 2023 survivors — hindsight
+  is embedded; `in-sample period` is the catalogue window for the
+  characteristic, not necessarily the cited paper's headline-test window,
+  which smears the post-sample window toward zero.
