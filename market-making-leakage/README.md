@@ -78,6 +78,17 @@ Corollary 4.4, by quadrature):
   1.33 → 2.43) — the paper's constant-linear-quote restriction
   is doing enormous work.
 
+- **Order-flow mix at the equilibrium** (notebook §7c): expected
+  gross quantity is **14.3% informed / 85.7% uninformed**
+  (1.00 vs 5.96 over the horizon), but U-shaped in time —
+  ~22% informed at $t=0.25$, ~0% mid-horizon where $A(t)$
+  decays through $\beta^\alpha$ and the skew exactly taxes his
+  edge, ~38% near $T$ where constant skew over-taxes the
+  remaining signal value. Realised mix is path-dependent
+  (seeded sample path: 7.0% informed); §7c shows expected and
+  sample-path stacked mix, absolute flows, and $\alpha_t$/$S_t$
+  side by side. Standalone: [`flow_mix.py`](flow_mix.py).
+
 ## Two-agent RL rebuild: co-training converges to the equilibrium
 
 [`market_making_leakage_nash.ipynb`](market_making_leakage_nash.ipynb)
