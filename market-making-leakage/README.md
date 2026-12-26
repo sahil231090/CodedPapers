@@ -88,6 +88,17 @@ Corollary 4.4, by quadrature):
   (seeded sample path: 7.0% informed); §7c shows expected and
   sample-path stacked mix, absolute flows, and $\alpha_t$/$S_t$
   side by side. Standalone: [`flow_mix.py`](flow_mix.py).
+- **Pathwise PnL for all three parties** (notebook §7d): the
+  decomposition $\Pi_M=R_U-\Pi_I$, $\Pi_U=-R_U$ holds on every
+  path (zero-sum), and 20,000 seeded paths recover the §7 means
+  (maker 7.17, informed 0.43, uninformed −7.61). A 3×3 figure
+  puts PnL histograms on the diagonal, PnL scatter in the upper
+  triangle, and stock price paths, order-weighted execution
+  price vs fundamental, and total gross volume (mean 6.94) in
+  the lower triangle. Maker PnL correlates −0.96 with
+  uninformed PnL and only −0.28 with informed PnL; informed
+  PnL is heavily right-skewed (median 0.15 vs mean 0.43).
+  Standalone: [`pnl_3x3.py`](pnl_3x3.py).
 
 ## Two-agent RL rebuild: co-training converges to the equilibrium
 
