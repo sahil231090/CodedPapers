@@ -1,0 +1,8 @@
+# Raw/derived tick caches are never committed (Binance CC BY-NC-SA,
+# code-fetch only — see DATA.md). Only results/*.csv derived tables are.
+cache/
+*.zip
+scripts/cor_stat
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
