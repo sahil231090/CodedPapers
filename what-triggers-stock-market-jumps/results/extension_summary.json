@@ -1,0 +1,38 @@
+{
+ "french_through": "2026-10-30",
+ "n_jumps_2023plus": 14,
+ "n_near": 17,
+ "jumps_by_year": {
+  "2024": 3,
+  "2025": 8,
+  "2026": 3
+ },
+ "trade_policy_share_pct": 42.857142857142854,
+ "policy_share_pct": 71.42857142857143,
+ "unknown_share_pct": 0.0,
+ "mpgs_share_pct": 8.928571428571429,
+ "up_jumps": 6,
+ "down_jumps": 8,
+ "policy_up_weight": 5.0,
+ "policy_down_weight": 5.0,
+ "ease_mean": 2.7857142857142856,
+ "confidence_mean": 2.7857142857142856,
+ "auth_2010s_ease": 2.6307471551724135,
+ "auth_2010s_conf": 2.591954017241379,
+ "auth_2010s_clarity": 0.7625245017241379,
+ "cnbc_robustness": {
+  "trade_policy_share_pct": 42.857142857142854,
+  "policy_share_pct": 69.64285714285714,
+  "validation_primary_match": 0.4286,
+  "validation_mean_overlap": 0.4157
+ },
+ "validation": {
+  "n": 21,
+  "primary_match": 0.5714285714285714,
+  "mean_overlap": 0.5726190476190476,
+  "our_policy_share": 0.5238095238095238,
+  "auth_policy_share": 0.37242063809523807,
+  "our_unknown_share": 0.03571428571428571,
+  "auth_unknown_share": 0.12698412857142857
+ }
+}

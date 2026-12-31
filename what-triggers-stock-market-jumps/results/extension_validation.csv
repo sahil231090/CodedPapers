@@ -1,0 +1,22 @@
+date,our_primary,our_secondary,auth_primary,match,overlap,our_policy,auth_policy,our_unknown,auth_unknown
+2019-01-04,monetary,macro,macro,False,0.5,0.75,0.25,0.0,0.0
+2019-08-05,Trade Policy,ERP/CC,Trade Policy,True,0.75,1.0,1.0,0.0,0.0
+2019-08-14,macro,Trade Policy,macro,True,0.75,0.25,0.0,0.0,0.0
+2019-08-23,Trade Policy,monetary,Trade Policy,True,0.75,1.0,1.0,0.0,0.0
+2020-02-24,Other NP,macro,Other NP,True,0.7916667,0.0,0.0,0.0,0.0
+2020-03-04,elections,Other NP,elections,True,0.85,0.75,0.9,0.0,0.0
+2020-03-12,Other NP,monetary,macro,False,0.2,0.25,0.2,0.0,0.0
+2020-03-20,Other NP,govspend,Regulation,False,0.0,0.25,0.8333333,0.0,0.0
+2020-03-30,govspend,monetary,Other Policy,False,0.0,1.0,0.6666667,0.0,0.1666667
+2020-04-17,Other Policy,Other NP,Other NP,False,0.75,0.75,0.5,0.0,0.0
+2020-06-05,macro,corporate,macro,True,0.75,0.0,0.0,0.0,0.0
+2020-10-28,Other NP,elections,Other NP,True,0.8333333,0.25,0.1666667,0.0,0.0
+2021-01-27,Other Policy,corporate,Other Policy,True,0.75,0.75,0.9166667,0.0,0.0
+2022-03-07,sovmil,commodities,commodities,False,0.45,0.75,0.2,0.0,0.0
+2022-04-29,corporate,macro,corporate,True,0.9,0.0,0.0,0.0,0.0
+2022-05-09,monetary,macro,unknown,False,0.0,0.75,0.0,0.0,1.0
+2022-06-13,monetary,macro,macro,False,0.4375,0.75,0.1875,0.0,0.25
+2022-07-19,corporate,macro,corporate,True,0.8125,0.0,0.0,0.0,0.0
+2022-10-03,unknown,taxes,unknown,True,0.75,0.25,0.0,0.75,0.75
+2022-10-13,taxes,macro,macro,False,0.25,0.75,0.0,0.0,0.5
+2022-11-30,monetary,macro,monetary,True,0.75,0.75,1.0,0.0,0.0

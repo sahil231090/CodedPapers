@@ -1,0 +1,15 @@
+date,ret_pct,primary,secondary,ease,confidence,source,evidence,commodities,corporate,elections,ERP/CC,foreign,govspend,Trade Policy,macro,monetary,No Article,Other NP,Other Policy,Regulation,sovmil,taxes,terror,unknown,policy
+2024-08-05,-3.0,macro,ERP/CC,2,2,WSJ archive headlines,"global rout, Japan carry-trade unwind, Fed rate-cut calculus (WSJ)",0.0,0.0,0.0,0.25,0.0,0.0,0.0,0.75,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.25
+2024-11-06,2.93,elections,taxes,3,3,WSJ archive headlines,stocks soar as Trump win reverberates through markets (WSJ),0.0,0.0,0.75,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.25,0.0,0.0,1.0
+2024-12-18,-3.15,monetary,macro,3,3,WSJ archive headlines,"Fed signals slower rate cuts, Dow falls 1100 (WSJ)",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.25,0.75,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.75
+2025-03-10,-2.88,Trade Policy,macro,2,2,WSJ archive headlines,"Nasdaq worst day since 2022, recession weighed, trade war (WSJ)",0.0,0.0,0.0,0.0,0.0,0.0,0.75,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.75
+2025-04-03,-5.12,Trade Policy,macro,3,3,WSJ archive headlines,global equities tumble on sweeping US tariffs (WSJ),0.0,0.0,0.0,0.0,0.0,0.0,0.75,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.75
+2025-04-04,-5.91,Trade Policy,macro,3,3,WSJ archive headlines,"China hits back with sweeping tariffs, two-day rout (WSJ)",0.0,0.0,0.0,0.0,0.0,0.0,0.75,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.75
+2025-04-09,9.68,Trade Policy,macro,3,3,WSJ archive headlines,tariff pause sparks historic rally (WSJ),0.0,0.0,0.0,0.0,0.0,0.0,0.75,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.75
+2025-04-10,-3.53,Trade Policy,macro,3,3,WSJ archive headlines,"stocks tumble as trade-war jitters return, China escalation (WSJ)",0.0,0.0,0.0,0.0,0.0,0.0,0.75,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.75
+2025-04-22,2.58,Trade Policy,monetary,3,3,WSJ archive headlines,stocks rally on tariff-easing hopes; Trump no intention of firing Powell (WSJ),0.0,0.0,0.0,0.0,0.0,0.0,0.75,0.0,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+2025-05-12,3.38,Trade Policy,macro,3,3,WSJ archive headlines,"trade thaw sparks stock rally, US-China tariff cuts (WSJ)",0.0,0.0,0.0,0.0,0.0,0.0,0.75,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.75
+2025-10-10,-2.78,Trade Policy,govspend,3,3,WSJ archive headlines,Trump 100% China tariff threat wipes out weekly gains; shutdown (WSJ),0.0,0.0,0.0,0.0,0.0,0.25,0.75,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+2026-03-31,3.03,sovmil,commodities,3,3,WSJ archive headlines,stocks jump on hopes Iran war may soon be over (WSJ),0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.75,0.0,0.0,0.0,0.75
+2026-04-08,2.5,sovmil,commodities,3,3,WSJ archive headlines,"stocks jump, oil tumbles on US-Iran cease-fire (WSJ)",0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.75,0.0,0.0,0.0,0.75
+2026-06-05,-2.79,corporate,macro,2,2,WSJ archive headlines,"chip-stock selloff, Nasdaq bloodbath; strong jobs report (WSJ)",0.0,0.75,0.0,0.0,0.0,0.0,0.0,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
