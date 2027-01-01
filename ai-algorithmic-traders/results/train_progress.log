@@ -1,0 +1,674 @@
+[2026-12-31 23:37:52] === 104 tasks, workers=3 ===
+[2026-12-31 23:37:52] start M6_gap0_w32 seed0
+[2026-12-31 23:37:52] start M6_gap50_w32 seed0
+[2026-12-31 23:37:52] start M6_gap100_w32 seed0
+[2026-12-31 23:41:21] M6_gap0_w32 seed0 iter 500/500 informed rew/step 2.73 elapsed 201s
+[2026-12-31 23:41:23] done M6_gap0_w32 seed0 wall=210s gap_term=3.9 inf_profit=158 uninf_total=1126
+[2026-12-31 23:41:23] start M4_gap100_w32 seed0
+[2026-12-31 23:41:23] finished ('M6_gap0_w32', 0, 'trained') elapsed=211s
+[2026-12-31 23:41:25] M6_gap50_w32 seed0 iter 500/500 informed rew/step 4.88 elapsed 204s
+[2026-12-31 23:41:26] M6_gap100_w32 seed0 iter 500/500 informed rew/step 18.57 elapsed 205s
+[2026-12-31 23:41:26] done M6_gap50_w32 seed0 wall=213s gap_term=18.1 inf_profit=578 uninf_total=528
+[2026-12-31 23:41:26] start M4_gap50_w32 seed0
+[2026-12-31 23:41:26] finished ('M6_gap50_w32', 0, 'trained') elapsed=214s
+[2026-12-31 23:41:27] done M6_gap100_w32 seed0 wall=214s gap_term=33.9 inf_profit=1241 uninf_total=-168
+[2026-12-31 23:41:27] start M4_gap0_w32 seed0
+[2026-12-31 23:41:27] finished ('M6_gap100_w32', 0, 'trained') elapsed=215s
+[2026-12-31 23:44:31] M4_gap100_w32 seed0 iter 500/500 informed rew/step 33.25 elapsed 188s
+[2026-12-31 23:44:33] done M4_gap100_w32 seed0 wall=190s gap_term=38.8 inf_profit=1584 uninf_total=-716
+[2026-12-31 23:44:33] finished ('M4_gap100_w32', 0, 'trained') elapsed=401s
+[2026-12-31 23:44:33] M4_gap0_w32 seed0 iter 500/500 informed rew/step 4.64 elapsed 186s
+[2026-12-31 23:44:33] start M2_gap100_w32 seed0
+[2026-12-31 23:44:34] done M4_gap0_w32 seed0 wall=187s gap_term=6.7 inf_profit=197 uninf_total=1120
+[2026-12-31 23:44:34] finished ('M4_gap0_w32', 0, 'trained') elapsed=402s
+[2026-12-31 23:44:34] start M2_gap50_w32 seed0
+[2026-12-31 23:44:34] M4_gap50_w32 seed0 iter 500/500 informed rew/step 15.38 elapsed 188s
+[2026-12-31 23:44:36] done M4_gap50_w32 seed0 wall=190s gap_term=18.8 inf_profit=557 uninf_total=450
+[2026-12-31 23:44:36] finished ('M4_gap50_w32', 0, 'trained') elapsed=404s
+[2026-12-31 23:44:36] start M2_gap0_w32 seed0
+[2026-12-31 23:47:07] === 104 tasks, workers=3 ===
+[2026-12-31 23:47:07] cache hit M6_gap100_w32 seed0
+[2026-12-31 23:47:07] cache hit M6_gap50_w32 seed0
+[2026-12-31 23:47:07] cache hit M6_gap0_w32 seed0
+[2026-12-31 23:47:07] cache hit M4_gap50_w32 seed0
+[2026-12-31 23:47:07] cache hit M4_gap0_w32 seed0
+[2026-12-31 23:47:07] cache hit M4_gap100_w32 seed0
+[2026-12-31 23:47:07] finished ('M6_gap100_w32', 0, 'cached') elapsed=0s
+[2026-12-31 23:47:07] finished ('M6_gap0_w32', 0, 'cached') elapsed=0s
+[2026-12-31 23:47:07] finished ('M4_gap50_w32', 0, 'cached') elapsed=0s
+[2026-12-31 23:47:07] finished ('M4_gap0_w32', 0, 'cached') elapsed=0s
+[2026-12-31 23:47:07] finished ('M4_gap100_w32', 0, 'cached') elapsed=0s
+[2026-12-31 23:47:07] finished ('M6_gap50_w32', 0, 'cached') elapsed=0s
+[2026-12-31 23:47:08] start M2_gap100_w32 seed0
+[2026-12-31 23:47:08] start M2_gap50_w32 seed0
+[2026-12-31 23:47:08] start M2_gap0_w32 seed0
+[2026-12-31 23:50:07] M2_gap0_w32 seed0 iter 500/500 informed rew/step 3.29 elapsed 170s
+[2026-12-31 23:50:08] done M2_gap0_w32 seed0 wall=180s gap_term=7.2 inf_profit=176 uninf_total=1094
+[2026-12-31 23:50:08] finished ('M2_gap0_w32', 0, 'trained') elapsed=181s
+[2026-12-31 23:50:08] start M1_gap100_w32 seed0
+[2026-12-31 23:50:09] M2_gap50_w32 seed0 iter 500/500 informed rew/step 15.59 elapsed 171s
+[2026-12-31 23:50:09] done M2_gap50_w32 seed0 wall=182s gap_term=28.9 inf_profit=939 uninf_total=-18
+[2026-12-31 23:50:09] start M1_gap50_w32 seed0
+[2026-12-31 23:50:09] finished ('M2_gap50_w32', 0, 'trained') elapsed=182s
+[2026-12-31 23:50:10] M2_gap100_w32 seed0 iter 500/500 informed rew/step 16.53 elapsed 173s
+[2026-12-31 23:50:11] done M2_gap100_w32 seed0 wall=183s gap_term=54.7 inf_profit=1378 uninf_total=-1164
+[2026-12-31 23:50:11] start M1_gap0_w32 seed0
+[2026-12-31 23:50:11] finished ('M2_gap100_w32', 0, 'trained') elapsed=184s
+[2026-12-31 23:52:53] M1_gap100_w32 seed0 iter 500/500 informed rew/step 23.27 elapsed 165s
+[2026-12-31 23:52:54] done M1_gap100_w32 seed0 wall=166s gap_term=56.5 inf_profit=1789 uninf_total=-1267
+[2026-12-31 23:52:54] start M6_gap100_w32 seed1
+[2026-12-31 23:52:54] finished ('M1_gap100_w32', 0, 'trained') elapsed=346s
+[2026-12-31 23:52:55] M1_gap0_w32 seed0 iter 500/500 informed rew/step 6.18 elapsed 164s
+[2026-12-31 23:52:56] done M1_gap0_w32 seed0 wall=165s gap_term=8.1 inf_profit=295 uninf_total=1006
+[2026-12-31 23:52:56] finished ('M1_gap0_w32', 0, 'trained') elapsed=349s
+[2026-12-31 23:52:56] start M6_gap50_w32 seed1
+[2026-12-31 23:52:57] M1_gap50_w32 seed0 iter 500/500 informed rew/step 15.95 elapsed 168s
+[2026-12-31 23:52:58] done M1_gap50_w32 seed0 wall=169s gap_term=25.4 inf_profit=655 uninf_total=541
+[2026-12-31 23:52:58] start M6_gap0_w32 seed1
+[2026-12-31 23:52:58] finished ('M1_gap50_w32', 0, 'trained') elapsed=351s
+[2026-12-31 23:56:15] M6_gap100_w32 seed1 iter 500/500 informed rew/step 19.90 elapsed 202s
+[2026-12-31 23:56:17] done M6_gap100_w32 seed1 wall=203s gap_term=41.6 inf_profit=1281 uninf_total=-388
+[2026-12-31 23:56:17] start M4_gap100_w32 seed1
+[2026-12-31 23:56:17] finished ('M6_gap100_w32', 1, 'trained') elapsed=549s
+[2026-12-31 23:56:19] M6_gap50_w32 seed1 iter 500/500 informed rew/step 4.29 elapsed 203s
+[2026-12-31 23:56:19] M6_gap0_w32 seed1 iter 500/500 informed rew/step 4.08 elapsed 201s
+[2026-12-31 23:56:20] done M6_gap50_w32 seed1 wall=204s gap_term=16.6 inf_profit=610 uninf_total=511
+[2026-12-31 23:56:20] start M4_gap50_w32 seed1
+[2026-12-31 23:56:20] finished ('M6_gap50_w32', 1, 'trained') elapsed=553s
+[2026-12-31 23:56:20] done M6_gap0_w32 seed1 wall=202s gap_term=5.0 inf_profit=161 uninf_total=1110
+[2026-12-31 23:56:20] start M4_gap0_w32 seed1
+[2026-12-31 23:56:20] finished ('M6_gap0_w32', 1, 'trained') elapsed=553s
+[2026-12-31 23:59:25] M4_gap100_w32 seed1 iter 500/500 informed rew/step 24.05 elapsed 188s
+[2026-12-31 23:59:26] done M4_gap100_w32 seed1 wall=189s gap_term=45.5 inf_profit=1420 uninf_total=-721
+[2026-12-31 23:59:26] finished ('M4_gap100_w32', 1, 'trained') elapsed=739s
+[2026-12-31 23:59:26] start M2_gap100_w32 seed1
+[2026-12-31 23:59:27] M4_gap50_w32 seed1 iter 500/500 informed rew/step 12.03 elapsed 187s
+[2026-12-31 23:59:28] M4_gap0_w32 seed1 iter 500/500 informed rew/step 2.99 elapsed 187s
+[2026-12-31 23:59:28] done M4_gap50_w32 seed1 wall=188s gap_term=20.2 inf_profit=880 uninf_total=124
+[2026-12-31 23:59:28] finished ('M4_gap50_w32', 1, 'trained') elapsed=741s
+[2026-12-31 23:59:28] start M2_gap50_w32 seed1
+[2026-12-31 23:59:29] done M4_gap0_w32 seed1 wall=188s gap_term=5.1 inf_profit=170 uninf_total=1112
+[2026-12-31 23:59:29] start M2_gap0_w32 seed1
+[2026-12-31 23:59:29] finished ('M4_gap0_w32', 1, 'trained') elapsed=741s
+[2027-01-01 00:02:18] M2_gap0_w32 seed1 iter 500/500 informed rew/step 5.59 elapsed 169s
+[2027-01-01 00:02:18] done M2_gap0_w32 seed1 wall=170s gap_term=8.2 inf_profit=211 uninf_total=1077
+[2027-01-01 00:02:18] finished ('M2_gap0_w32', 1, 'trained') elapsed=911s
+[2027-01-01 00:02:18] start M1_gap100_w32 seed1
+[2027-01-01 00:02:19] M2_gap50_w32 seed1 iter 500/500 informed rew/step 16.58 elapsed 170s
+[2027-01-01 00:02:19] M2_gap100_w32 seed1 iter 500/500 informed rew/step 39.11 elapsed 173s
+[2027-01-01 00:02:20] done M2_gap50_w32 seed1 wall=171s gap_term=26.4 inf_profit=899 uninf_total=-154
+[2027-01-01 00:02:20] finished ('M2_gap50_w32', 1, 'trained') elapsed=912s
+[2027-01-01 00:02:20] start M1_gap50_w32 seed1
+[2027-01-01 00:02:20] done M2_gap100_w32 seed1 wall=174s gap_term=55.9 inf_profit=1967 uninf_total=-1707
+[2027-01-01 00:02:20] finished ('M2_gap100_w32', 1, 'trained') elapsed=912s
+[2027-01-01 00:02:20] start M1_gap0_w32 seed1
+[2027-01-01 00:05:01] M1_gap100_w32 seed1 iter 500/500 informed rew/step 12.78 elapsed 162s
+[2027-01-01 00:05:01] M1_gap50_w32 seed1 iter 500/500 informed rew/step 9.75 elapsed 161s
+[2027-01-01 00:05:02] done M1_gap50_w32 seed1 wall=162s gap_term=23.3 inf_profit=552 uninf_total=673
+[2027-01-01 00:05:02] done M1_gap100_w32 seed1 wall=163s gap_term=42.3 inf_profit=863 uninf_total=-88
+[2027-01-01 00:05:02] finished ('M1_gap50_w32', 1, 'trained') elapsed=1074s
+[2027-01-01 00:05:02] finished ('M1_gap100_w32', 1, 'trained') elapsed=1074s
+[2027-01-01 00:05:02] M1_gap0_w32 seed1 iter 500/500 informed rew/step 5.87 elapsed 162s
+[2027-01-01 00:05:02] start M6_gap100_w32 seed2
+[2027-01-01 00:05:02] start M6_gap50_w32 seed2
+[2027-01-01 00:05:02] done M1_gap0_w32 seed1 wall=163s gap_term=10.3 inf_profit=239 uninf_total=1017
+[2027-01-01 00:05:02] finished ('M1_gap0_w32', 1, 'trained') elapsed=1075s
+[2027-01-01 00:05:02] start M6_gap0_w32 seed2
+[2027-01-01 00:08:19] M6_gap0_w32 seed2 iter 500/500 informed rew/step 3.36 elapsed 196s
+[2027-01-01 00:08:20] done M6_gap0_w32 seed2 wall=198s gap_term=5.9 inf_profit=161 uninf_total=1138
+[2027-01-01 00:08:20] finished ('M6_gap0_w32', 2, 'trained') elapsed=1273s
+[2027-01-01 00:08:20] start M4_gap100_w32 seed2
+[2027-01-01 00:08:22] M6_gap50_w32 seed2 iter 500/500 informed rew/step 10.18 elapsed 200s
+[2027-01-01 00:08:23] done M6_gap50_w32 seed2 wall=201s gap_term=18.0 inf_profit=664 uninf_total=448
+[2027-01-01 00:08:23] start M4_gap50_w32 seed2
+[2027-01-01 00:08:23] finished ('M6_gap50_w32', 2, 'trained') elapsed=1276s
+[2027-01-01 00:08:24] M6_gap100_w32 seed2 iter 500/500 informed rew/step 27.48 elapsed 201s
+[2027-01-01 00:08:25] done M6_gap100_w32 seed2 wall=203s gap_term=30.7 inf_profit=1145 uninf_total=-87
+[2027-01-01 00:08:25] start M4_gap0_w32 seed2
+[2027-01-01 00:08:25] finished ('M6_gap100_w32', 2, 'trained') elapsed=1277s
+[2027-01-01 00:11:28] M4_gap100_w32 seed2 iter 500/500 informed rew/step 17.29 elapsed 188s
+[2027-01-01 00:11:29] done M4_gap100_w32 seed2 wall=189s gap_term=36.8 inf_profit=1391 uninf_total=-508
+[2027-01-01 00:11:29] start M2_gap100_w32 seed2
+[2027-01-01 00:11:29] finished ('M4_gap100_w32', 2, 'trained') elapsed=1462s
+[2027-01-01 00:11:30] M4_gap50_w32 seed2 iter 500/500 informed rew/step 10.57 elapsed 187s
+[2027-01-01 00:11:31] done M4_gap50_w32 seed2 wall=188s gap_term=18.5 inf_profit=709 uninf_total=148
+[2027-01-01 00:11:31] finished ('M4_gap50_w32', 2, 'trained') elapsed=1464s
+[2027-01-01 00:11:31] start M2_gap50_w32 seed2
+[2027-01-01 00:11:32] M4_gap0_w32 seed2 iter 500/500 informed rew/step 2.55 elapsed 187s
+[2027-01-01 00:11:33] done M4_gap0_w32 seed2 wall=188s gap_term=5.7 inf_profit=164 uninf_total=1127
+[2027-01-01 00:11:33] finished ('M4_gap0_w32', 2, 'trained') elapsed=1465s
+[2027-01-01 00:11:33] start M2_gap0_w32 seed2
+[2027-01-01 00:14:19] M2_gap50_w32 seed2 iter 500/500 informed rew/step 15.10 elapsed 168s
+[2027-01-01 00:14:20] done M2_gap50_w32 seed2 wall=169s gap_term=34.8 inf_profit=634 uninf_total=183
+[2027-01-01 00:14:20] finished ('M2_gap50_w32', 2, 'trained') elapsed=1633s
+[2027-01-01 00:14:20] start M1_gap100_w32 seed2
+[2027-01-01 00:14:21] M2_gap100_w32 seed2 iter 500/500 informed rew/step 46.87 elapsed 171s
+[2027-01-01 00:14:22] done M2_gap100_w32 seed2 wall=173s gap_term=51.1 inf_profit=1991 uninf_total=-1939
+[2027-01-01 00:14:22] finished ('M2_gap100_w32', 2, 'trained') elapsed=1635s
+[2027-01-01 00:14:22] start M1_gap50_w32 seed2
+[2027-01-01 00:14:24] M2_gap0_w32 seed2 iter 500/500 informed rew/step 3.41 elapsed 171s
+[2027-01-01 00:14:25] done M2_gap0_w32 seed2 wall=172s gap_term=8.9 inf_profit=178 uninf_total=1078
+[2027-01-01 00:14:25] finished ('M2_gap0_w32', 2, 'trained') elapsed=1637s
+[2027-01-01 00:14:25] start M1_gap0_w32 seed2
+[2027-01-01 00:17:07] M1_gap100_w32 seed2 iter 500/500 informed rew/step 35.04 elapsed 166s
+[2027-01-01 00:17:08] M1_gap50_w32 seed2 iter 500/500 informed rew/step 12.81 elapsed 166s
+[2027-01-01 00:17:08] done M1_gap100_w32 seed2 wall=168s gap_term=60.1 inf_profit=2155 uninf_total=-2014
+[2027-01-01 00:17:08] start M6_gap100_w32 seed3
+[2027-01-01 00:17:08] finished ('M1_gap100_w32', 2, 'trained') elapsed=1801s
+[2027-01-01 00:17:09] done M1_gap50_w32 seed2 wall=166s gap_term=18.7 inf_profit=681 uninf_total=586
+[2027-01-01 00:17:09] finished ('M1_gap50_w32', 2, 'trained') elapsed=1801s
+[2027-01-01 00:17:09] start M6_gap50_w32 seed3
+[2027-01-01 00:17:09] M1_gap0_w32 seed2 iter 500/500 informed rew/step 2.02 elapsed 164s
+[2027-01-01 00:17:10] done M1_gap0_w32 seed2 wall=165s gap_term=9.9 inf_profit=238 uninf_total=1051
+[2027-01-01 00:17:10] finished ('M1_gap0_w32', 2, 'trained') elapsed=1803s
+[2027-01-01 00:17:10] start M6_gap0_w32 seed3
+[2027-01-01 00:20:26] M6_gap50_w32 seed3 iter 500/500 informed rew/step 13.37 elapsed 198s
+[2027-01-01 00:20:28] done M6_gap50_w32 seed3 wall=199s gap_term=16.6 inf_profit=596 uninf_total=502
+[2027-01-01 00:20:28] start M4_gap100_w32 seed3
+[2027-01-01 00:20:28] finished ('M6_gap50_w32', 3, 'trained') elapsed=2001s
+[2027-01-01 00:20:28] M6_gap0_w32 seed3 iter 500/500 informed rew/step 3.02 elapsed 198s
+[2027-01-01 00:20:29] done M6_gap0_w32 seed3 wall=199s gap_term=4.8 inf_profit=156 uninf_total=1131
+[2027-01-01 00:20:29] start M4_gap50_w32 seed3
+[2027-01-01 00:20:29] finished ('M6_gap0_w32', 3, 'trained') elapsed=2002s
+[2027-01-01 00:20:31] M6_gap100_w32 seed3 iter 500/500 informed rew/step 20.35 elapsed 203s
+[2027-01-01 00:20:33] done M6_gap100_w32 seed3 wall=204s gap_term=33.2 inf_profit=1197 uninf_total=-69
+[2027-01-01 00:20:33] start M4_gap0_w32 seed3
+[2027-01-01 00:20:33] finished ('M6_gap100_w32', 3, 'trained') elapsed=2005s
+[2027-01-01 00:23:34] M4_gap50_w32 seed3 iter 500/500 informed rew/step 7.60 elapsed 185s
+[2027-01-01 00:23:35] M4_gap100_w32 seed3 iter 500/500 informed rew/step 52.66 elapsed 186s
+[2027-01-01 00:23:35] done M4_gap50_w32 seed3 wall=186s gap_term=18.2 inf_profit=697 uninf_total=340
+[2027-01-01 00:23:35] start M2_gap100_w32 seed3
+[2027-01-01 00:23:35] finished ('M4_gap50_w32', 3, 'trained') elapsed=2188s
+[2027-01-01 00:23:36] done M4_gap100_w32 seed3 wall=188s gap_term=47.7 inf_profit=2222 uninf_total=-1692
+[2027-01-01 00:23:36] start M2_gap50_w32 seed3
+[2027-01-01 00:23:36] finished ('M4_gap100_w32', 3, 'trained') elapsed=2188s
+[2027-01-01 00:23:37] M4_gap0_w32 seed3 iter 500/500 informed rew/step 5.15 elapsed 185s
+[2027-01-01 00:23:38] done M4_gap0_w32 seed3 wall=186s gap_term=6.9 inf_profit=166 uninf_total=1124
+[2027-01-01 00:23:38] start M2_gap0_w32 seed3
+[2027-01-01 00:23:38] finished ('M4_gap0_w32', 3, 'trained') elapsed=2191s
+[2027-01-01 00:26:27] M2_gap100_w32 seed3 iter 500/500 informed rew/step 44.97 elapsed 171s
+[2027-01-01 00:26:28] done M2_gap100_w32 seed3 wall=172s gap_term=81.1 inf_profit=2169 uninf_total=-2990
+[2027-01-01 00:26:28] start M1_gap100_w32 seed3
+[2027-01-01 00:26:28] finished ('M2_gap100_w32', 3, 'trained') elapsed=2361s
+[2027-01-01 00:26:30] M2_gap50_w32 seed3 iter 500/500 informed rew/step 33.77 elapsed 174s
+[2027-01-01 00:26:31] done M2_gap50_w32 seed3 wall=175s gap_term=30.4 inf_profit=1518 uninf_total=-837
+[2027-01-01 00:26:31] finished ('M2_gap50_w32', 3, 'trained') elapsed=2364s
+[2027-01-01 00:26:31] start M1_gap50_w32 seed3
+[2027-01-01 00:26:33] M2_gap0_w32 seed3 iter 500/500 informed rew/step 5.63 elapsed 175s
+[2027-01-01 00:26:34] done M2_gap0_w32 seed3 wall=176s gap_term=8.0 inf_profit=187 uninf_total=1117
+[2027-01-01 00:26:34] start M1_gap0_w32 seed3
+[2027-01-01 00:26:34] finished ('M2_gap0_w32', 3, 'trained') elapsed=2367s
+[2027-01-01 00:29:13] M1_gap100_w32 seed3 iter 500/500 informed rew/step 35.76 elapsed 165s
+[2027-01-01 00:29:14] done M1_gap100_w32 seed3 wall=166s gap_term=43.9 inf_profit=1226 uninf_total=-251
+[2027-01-01 00:29:14] start M6_gap100_w32 seed4
+[2027-01-01 00:29:14] finished ('M1_gap100_w32', 3, 'trained') elapsed=2527s
+[2027-01-01 00:29:16] M1_gap50_w32 seed3 iter 500/500 informed rew/step 15.48 elapsed 166s
+[2027-01-01 00:29:18] done M1_gap50_w32 seed3 wall=167s gap_term=20.9 inf_profit=709 uninf_total=522
+[2027-01-01 00:29:18] start M6_gap50_w32 seed4
+[2027-01-01 00:29:18] finished ('M1_gap50_w32', 3, 'trained') elapsed=2530s
+[2027-01-01 00:29:18] M1_gap0_w32 seed3 iter 500/500 informed rew/step 3.10 elapsed 164s
+[2027-01-01 00:29:19] done M1_gap0_w32 seed3 wall=165s gap_term=11.1 inf_profit=286 uninf_total=1026
+[2027-01-01 00:29:19] start M6_gap0_w32 seed4
+[2027-01-01 00:29:19] finished ('M1_gap0_w32', 3, 'trained') elapsed=2532s
+[2027-01-01 00:32:37] M6_gap100_w32 seed4 iter 500/500 informed rew/step 28.57 elapsed 202s
+[2027-01-01 00:32:38] done M6_gap100_w32 seed4 wall=204s gap_term=36.2 inf_profit=1456 uninf_total=-502
+[2027-01-01 00:32:38] start M4_gap100_w32 seed4
+[2027-01-01 00:32:38] finished ('M6_gap100_w32', 4, 'trained') elapsed=2731s
+[2027-01-01 00:32:40] M6_gap0_w32 seed4 iter 500/500 informed rew/step 3.08 elapsed 201s
+[2027-01-01 00:32:40] M6_gap50_w32 seed4 iter 500/500 informed rew/step 10.30 elapsed 202s
+[2027-01-01 00:32:41] done M6_gap0_w32 seed4 wall=202s gap_term=5.8 inf_profit=163 uninf_total=1140
+[2027-01-01 00:32:41] start M4_gap50_w32 seed4
+[2027-01-01 00:32:41] finished ('M6_gap0_w32', 4, 'trained') elapsed=2734s
+[2027-01-01 00:32:41] done M6_gap50_w32 seed4 wall=204s gap_term=18.0 inf_profit=636 uninf_total=530
+[2027-01-01 00:32:41] finished ('M6_gap50_w32', 4, 'trained') elapsed=2734s
+[2027-01-01 00:32:41] start M4_gap0_w32 seed4
+[2027-01-01 00:35:46] M4_gap100_w32 seed4 iter 500/500 informed rew/step 43.75 elapsed 187s
+[2027-01-01 00:35:47] M4_gap50_w32 seed4 iter 500/500 informed rew/step 14.40 elapsed 186s
+[2027-01-01 00:35:47] done M4_gap100_w32 seed4 wall=189s gap_term=100.1 inf_profit=2274 uninf_total=-4480
+[2027-01-01 00:35:47] finished ('M4_gap100_w32', 4, 'trained') elapsed=2920s
+[2027-01-01 00:35:47] start M2_gap100_w32 seed4
+[2027-01-01 00:35:47] M4_gap0_w32 seed4 iter 500/500 informed rew/step 3.57 elapsed 186s
+[2027-01-01 00:35:48] done M4_gap50_w32 seed4 wall=186s gap_term=19.1 inf_profit=619 uninf_total=463
+[2027-01-01 00:35:48] finished ('M4_gap50_w32', 4, 'trained') elapsed=2920s
+[2027-01-01 00:35:48] start M2_gap50_w32 seed4
+[2027-01-01 00:35:48] done M4_gap0_w32 seed4 wall=187s gap_term=6.1 inf_profit=172 uninf_total=1118
+[2027-01-01 00:35:48] start M2_gap0_w32 seed4
+[2027-01-01 00:35:48] finished ('M4_gap0_w32', 4, 'trained') elapsed=2921s
+[2027-01-01 00:38:37] M2_gap100_w32 seed4 iter 500/500 informed rew/step 68.25 elapsed 170s
+[2027-01-01 00:38:38] done M2_gap100_w32 seed4 wall=171s gap_term=67.8 inf_profit=2272 uninf_total=-2207
+[2027-01-01 00:38:38] finished ('M2_gap100_w32', 4, 'trained') elapsed=3091s
+[2027-01-01 00:38:38] start M1_gap100_w32 seed4
+[2027-01-01 00:38:39] M2_gap0_w32 seed4 iter 500/500 informed rew/step 2.52 elapsed 171s
+[2027-01-01 00:38:39] M2_gap50_w32 seed4 iter 500/500 informed rew/step 8.14 elapsed 171s
+[2027-01-01 00:38:39] done M2_gap0_w32 seed4 wall=171s gap_term=4.3 inf_profit=203 uninf_total=1118
+[2027-01-01 00:38:39] start M1_gap50_w32 seed4
+[2027-01-01 00:38:39] finished ('M2_gap0_w32', 4, 'trained') elapsed=3092s
+[2027-01-01 00:38:40] done M2_gap50_w32 seed4 wall=172s gap_term=25.2 inf_profit=661 uninf_total=254
+[2027-01-01 00:38:40] finished ('M2_gap50_w32', 4, 'trained') elapsed=3092s
+[2027-01-01 00:38:40] start M1_gap0_w32 seed4
+[2027-01-01 00:41:20] M1_gap100_w32 seed4 iter 500/500 informed rew/step 14.93 elapsed 161s
+[2027-01-01 00:41:21] done M1_gap100_w32 seed4 wall=163s gap_term=51.4 inf_profit=1254 uninf_total=-595
+[2027-01-01 00:41:21] start M6_gap100_w32 seed5
+[2027-01-01 00:41:21] finished ('M1_gap100_w32', 4, 'trained') elapsed=3254s
+[2027-01-01 00:41:22] M1_gap50_w32 seed4 iter 500/500 informed rew/step 17.86 elapsed 163s
+[2027-01-01 00:41:22] M1_gap0_w32 seed4 iter 500/500 informed rew/step 5.08 elapsed 163s
+[2027-01-01 00:41:23] done M1_gap50_w32 seed4 wall=163s gap_term=28.8 inf_profit=586 uninf_total=507
+[2027-01-01 00:41:23] start M6_gap50_w32 seed5
+[2027-01-01 00:41:23] finished ('M1_gap50_w32', 4, 'trained') elapsed=3256s
+[2027-01-01 00:41:23] done M1_gap0_w32 seed4 wall=164s gap_term=8.4 inf_profit=237 uninf_total=1046
+[2027-01-01 00:41:23] finished ('M1_gap0_w32', 4, 'trained') elapsed=3256s
+[2027-01-01 00:41:23] start M6_gap0_w32 seed5
+[2027-01-01 00:44:41] M6_gap100_w32 seed5 iter 500/500 informed rew/step 19.92 elapsed 200s
+[2027-01-01 00:44:43] M6_gap50_w32 seed5 iter 500/500 informed rew/step 8.40 elapsed 200s
+[2027-01-01 00:44:43] done M6_gap100_w32 seed5 wall=201s gap_term=29.0 inf_profit=1127 uninf_total=-45
+[2027-01-01 00:44:43] finished ('M6_gap100_w32', 5, 'trained') elapsed=3455s
+[2027-01-01 00:44:43] start M4_gap100_w32 seed5
+[2027-01-01 00:44:43] done M6_gap50_w32 seed5 wall=201s gap_term=20.0 inf_profit=605 uninf_total=440
+[2027-01-01 00:44:43] start M4_gap50_w32 seed5
+[2027-01-01 00:44:43] finished ('M6_gap50_w32', 5, 'trained') elapsed=3456s
+[2027-01-01 00:44:44] M6_gap0_w32 seed5 iter 500/500 informed rew/step 2.14 elapsed 200s
+[2027-01-01 00:44:44] done M6_gap0_w32 seed5 wall=201s gap_term=4.7 inf_profit=159 uninf_total=1126
+[2027-01-01 00:44:44] start M4_gap0_w32 seed5
+[2027-01-01 00:44:44] finished ('M6_gap0_w32', 5, 'trained') elapsed=3457s
+[2027-01-01 00:47:46] M4_gap50_w32 seed5 iter 500/500 informed rew/step 11.18 elapsed 183s
+[2027-01-01 00:47:46] M4_gap0_w32 seed5 iter 500/500 informed rew/step 2.32 elapsed 182s
+[2027-01-01 00:47:47] done M4_gap50_w32 seed5 wall=184s gap_term=17.9 inf_profit=644 uninf_total=421
+[2027-01-01 00:47:47] done M4_gap0_w32 seed5 wall=183s gap_term=8.0 inf_profit=174 uninf_total=1132
+[2027-01-01 00:47:47] start M2_gap100_w32 seed5
+[2027-01-01 00:47:47] start M2_gap50_w32 seed5
+[2027-01-01 00:47:47] finished ('M4_gap50_w32', 5, 'trained') elapsed=3640s
+[2027-01-01 00:47:47] finished ('M4_gap0_w32', 5, 'trained') elapsed=3640s
+[2027-01-01 00:47:48] M4_gap100_w32 seed5 iter 500/500 informed rew/step 19.74 elapsed 185s
+[2027-01-01 00:47:48] done M4_gap100_w32 seed5 wall=186s gap_term=36.9 inf_profit=1387 uninf_total=-465
+[2027-01-01 00:47:48] start M2_gap0_w32 seed5
+[2027-01-01 00:47:48] finished ('M4_gap100_w32', 5, 'trained') elapsed=3641s
+[2027-01-01 00:50:36] M2_gap0_w32 seed5 iter 500/500 informed rew/step 5.35 elapsed 167s
+[2027-01-01 00:50:37] M2_gap100_w32 seed5 iter 500/500 informed rew/step 24.27 elapsed 169s
+[2027-01-01 00:50:37] done M2_gap0_w32 seed5 wall=169s gap_term=4.8 inf_profit=186 uninf_total=1098
+[2027-01-01 00:50:37] start M1_gap100_w32 seed5
+[2027-01-01 00:50:37] finished ('M2_gap0_w32', 5, 'trained') elapsed=3810s
+[2027-01-01 00:50:37] M2_gap50_w32 seed5 iter 500/500 informed rew/step 14.06 elapsed 170s
+[2027-01-01 00:50:38] done M2_gap100_w32 seed5 wall=170s gap_term=48.0 inf_profit=1228 uninf_total=-948
+[2027-01-01 00:50:38] finished ('M2_gap100_w32', 5, 'trained') elapsed=3810s
+[2027-01-01 00:50:38] start M1_gap50_w32 seed5
+[2027-01-01 00:50:38] done M2_gap50_w32 seed5 wall=171s gap_term=24.4 inf_profit=930 uninf_total=9
+[2027-01-01 00:50:38] start M1_gap0_w32 seed5
+[2027-01-01 00:50:38] finished ('M2_gap50_w32', 5, 'trained') elapsed=3811s
+[2027-01-01 00:53:22] M1_gap100_w32 seed5 iter 500/500 informed rew/step 42.55 elapsed 164s
+[2027-01-01 00:53:23] done M1_gap100_w32 seed5 wall=166s gap_term=54.6 inf_profit=1925 uninf_total=-1301
+[2027-01-01 00:53:23] start M6_gap100_w32 seed6
+[2027-01-01 00:53:23] finished ('M1_gap100_w32', 5, 'trained') elapsed=3976s
+[2027-01-01 00:53:23] M1_gap0_w32 seed5 iter 500/500 informed rew/step 12.53 elapsed 165s
+[2027-01-01 00:53:24] done M1_gap0_w32 seed5 wall=166s gap_term=8.0 inf_profit=382 uninf_total=971
+[2027-01-01 00:53:24] start M6_gap50_w32 seed6
+[2027-01-01 00:53:24] finished ('M1_gap0_w32', 5, 'trained') elapsed=3977s
+[2027-01-01 00:53:25] M1_gap50_w32 seed5 iter 500/500 informed rew/step 28.45 elapsed 167s
+[2027-01-01 00:53:25] done M1_gap50_w32 seed5 wall=168s gap_term=25.0 inf_profit=1091 uninf_total=-61
+[2027-01-01 00:53:25] finished ('M1_gap50_w32', 5, 'trained') elapsed=3978s
+[2027-01-01 00:53:25] start M6_gap0_w32 seed6
+[2027-01-01 00:56:50] M6_gap50_w32 seed6 iter 500/500 informed rew/step 13.54 elapsed 205s
+[2027-01-01 00:56:50] M6_gap0_w32 seed6 iter 500/500 informed rew/step 3.60 elapsed 204s
+[2027-01-01 00:56:50] M6_gap100_w32 seed6 iter 500/500 informed rew/step 16.38 elapsed 207s
+[2027-01-01 00:56:51] done M6_gap50_w32 seed6 wall=206s gap_term=16.7 inf_profit=735 uninf_total=327
+[2027-01-01 00:56:51] done M6_gap100_w32 seed6 wall=208s gap_term=28.8 inf_profit=1153 uninf_total=-35
+[2027-01-01 00:56:51] done M6_gap0_w32 seed6 wall=205s gap_term=3.9 inf_profit=153 uninf_total=1119
+[2027-01-01 00:56:51] start M4_gap50_w32 seed6
+[2027-01-01 00:56:51] start M4_gap0_w32 seed6
+[2027-01-01 00:56:51] finished ('M6_gap0_w32', 6, 'trained') elapsed=4184s
+[2027-01-01 00:56:51] finished ('M6_gap100_w32', 6, 'trained') elapsed=4184s
+[2027-01-01 00:56:51] finished ('M6_gap50_w32', 6, 'trained') elapsed=4184s
+[2027-01-01 00:56:51] start M4_gap100_w32 seed6
+[2027-01-01 00:59:56] M4_gap50_w32 seed6 iter 500/500 informed rew/step 26.08 elapsed 185s
+[2027-01-01 00:59:57] M4_gap0_w32 seed6 iter 500/500 informed rew/step 4.36 elapsed 186s
+[2027-01-01 00:59:57] done M4_gap50_w32 seed6 wall=186s gap_term=19.5 inf_profit=855 uninf_total=110
+[2027-01-01 00:59:57] finished ('M4_gap50_w32', 6, 'trained') elapsed=4370s
+[2027-01-01 00:59:57] start M2_gap100_w32 seed6
+[2027-01-01 00:59:58] M4_gap100_w32 seed6 iter 500/500 informed rew/step 10.43 elapsed 186s
+[2027-01-01 00:59:58] done M4_gap0_w32 seed6 wall=187s gap_term=6.3 inf_profit=175 uninf_total=1104
+[2027-01-01 00:59:58] finished ('M4_gap0_w32', 6, 'trained') elapsed=4371s
+[2027-01-01 00:59:58] start M2_gap50_w32 seed6
+[2027-01-01 00:59:59] done M4_gap100_w32 seed6 wall=188s gap_term=40.1 inf_profit=796 uninf_total=-22
+[2027-01-01 00:59:59] start M2_gap0_w32 seed6
+[2027-01-01 00:59:59] finished ('M4_gap100_w32', 6, 'trained') elapsed=4371s
+[2027-01-01 01:02:46] M2_gap100_w32 seed6 iter 500/500 informed rew/step 21.29 elapsed 168s
+[2027-01-01 01:02:47] M2_gap0_w32 seed6 iter 500/500 informed rew/step 4.92 elapsed 168s
+[2027-01-01 01:02:47] M2_gap50_w32 seed6 iter 500/500 informed rew/step 13.21 elapsed 169s
+[2027-01-01 01:02:47] done M2_gap100_w32 seed6 wall=169s gap_term=43.9 inf_profit=1598 uninf_total=-1098
+[2027-01-01 01:02:47] start M1_gap100_w32 seed6
+[2027-01-01 01:02:47] finished ('M2_gap100_w32', 6, 'trained') elapsed=4540s
+[2027-01-01 01:02:48] done M2_gap0_w32 seed6 wall=169s gap_term=7.3 inf_profit=182 uninf_total=1105
+[2027-01-01 01:02:48] done M2_gap50_w32 seed6 wall=170s gap_term=30.1 inf_profit=1088 uninf_total=-335
+[2027-01-01 01:02:48] start M1_gap50_w32 seed6
+[2027-01-01 01:02:48] finished ('M2_gap50_w32', 6, 'trained') elapsed=4541s
+[2027-01-01 01:02:48] finished ('M2_gap0_w32', 6, 'trained') elapsed=4541s
+[2027-01-01 01:02:48] start M1_gap0_w32 seed6
+[2027-01-01 01:05:33] M1_gap50_w32 seed6 iter 500/500 informed rew/step 33.12 elapsed 165s
+[2027-01-01 01:05:33] M1_gap100_w32 seed6 iter 500/500 informed rew/step 50.65 elapsed 166s
+[2027-01-01 01:05:34] M1_gap0_w32 seed6 iter 500/500 informed rew/step 8.42 elapsed 166s
+[2027-01-01 01:05:34] done M1_gap50_w32 seed6 wall=166s gap_term=20.9 inf_profit=1208 uninf_total=-103
+[2027-01-01 01:05:34] start M6_gap100_w32 seed7
+[2027-01-01 01:05:34] finished ('M1_gap50_w32', 6, 'trained') elapsed=4707s
+[2027-01-01 01:05:34] done M1_gap100_w32 seed6 wall=167s gap_term=60.1 inf_profit=2254 uninf_total=-2035
+[2027-01-01 01:05:34] start M6_gap50_w32 seed7
+[2027-01-01 01:05:34] finished ('M1_gap100_w32', 6, 'trained') elapsed=4707s
+[2027-01-01 01:05:34] done M1_gap0_w32 seed6 wall=167s gap_term=10.5 inf_profit=233 uninf_total=1024
+[2027-01-01 01:05:34] start M6_gap0_w32 seed7
+[2027-01-01 01:05:34] finished ('M1_gap0_w32', 6, 'trained') elapsed=4707s
+[2027-01-01 01:08:53] M6_gap0_w32 seed7 iter 500/500 informed rew/step 3.19 elapsed 199s
+[2027-01-01 01:08:54] done M6_gap0_w32 seed7 wall=200s gap_term=5.7 inf_profit=161 uninf_total=1125
+[2027-01-01 01:08:54] finished ('M6_gap0_w32', 7, 'trained') elapsed=4907s
+[2027-01-01 01:08:54] start M4_gap100_w32 seed7
+[2027-01-01 01:08:55] M6_gap100_w32 seed7 iter 500/500 informed rew/step 25.89 elapsed 201s
+[2027-01-01 01:08:55] M6_gap50_w32 seed7 iter 500/500 informed rew/step 13.70 elapsed 201s
+[2027-01-01 01:08:56] done M6_gap100_w32 seed7 wall=202s gap_term=35.3 inf_profit=1239 uninf_total=-191
+[2027-01-01 01:08:56] start M4_gap50_w32 seed7
+[2027-01-01 01:08:56] finished ('M6_gap100_w32', 7, 'trained') elapsed=4909s
+[2027-01-01 01:08:56] done M6_gap50_w32 seed7 wall=202s gap_term=16.0 inf_profit=601 uninf_total=580
+[2027-01-01 01:08:56] start M4_gap0_w32 seed7
+[2027-01-01 01:08:56] finished ('M6_gap50_w32', 7, 'trained') elapsed=4909s
+[2027-01-01 01:12:04] M4_gap0_w32 seed7 iter 500/500 informed rew/step 4.99 elapsed 188s
+[2027-01-01 01:12:05] M4_gap50_w32 seed7 iter 500/500 informed rew/step 2.77 elapsed 188s
+[2027-01-01 01:12:05] M4_gap100_w32 seed7 iter 500/500 informed rew/step 18.92 elapsed 190s
+[2027-01-01 01:12:06] done M4_gap50_w32 seed7 wall=189s gap_term=21.1 inf_profit=425 uninf_total=624
+[2027-01-01 01:12:06] done M4_gap0_w32 seed7 wall=189s gap_term=6.8 inf_profit=172 uninf_total=1138
+[2027-01-01 01:12:06] finished ('M4_gap50_w32', 7, 'trained') elapsed=5098s
+[2027-01-01 01:12:06] start M2_gap100_w32 seed7
+[2027-01-01 01:12:06] finished ('M4_gap0_w32', 7, 'trained') elapsed=5098s
+[2027-01-01 01:12:06] start M2_gap50_w32 seed7
+[2027-01-01 01:12:06] done M4_gap100_w32 seed7 wall=191s gap_term=36.5 inf_profit=1307 uninf_total=-429
+[2027-01-01 01:12:06] start M2_gap0_w32 seed7
+[2027-01-01 01:12:06] finished ('M4_gap100_w32', 7, 'trained') elapsed=5099s
+[2027-01-01 01:14:57] M2_gap50_w32 seed7 iter 500/500 informed rew/step 17.31 elapsed 171s
+[2027-01-01 01:14:58] M2_gap0_w32 seed7 iter 500/500 informed rew/step 4.03 elapsed 172s
+[2027-01-01 01:14:58] done M2_gap50_w32 seed7 wall=172s gap_term=23.1 inf_profit=608 uninf_total=381
+[2027-01-01 01:14:58] start M1_gap100_w32 seed7
+[2027-01-01 01:14:58] finished ('M2_gap50_w32', 7, 'trained') elapsed=5271s
+[2027-01-01 01:14:58] done M2_gap0_w32 seed7 wall=172s gap_term=6.3 inf_profit=180 uninf_total=1082
+[2027-01-01 01:14:58] start M1_gap50_w32 seed7
+[2027-01-01 01:14:58] finished ('M2_gap0_w32', 7, 'trained') elapsed=5271s
+[2027-01-01 01:14:59] M2_gap100_w32 seed7 iter 500/500 informed rew/step 34.97 elapsed 173s
+[2027-01-01 01:15:01] done M2_gap100_w32 seed7 wall=175s gap_term=53.0 inf_profit=1845 uninf_total=-1496
+[2027-01-01 01:15:01] start M1_gap0_w32 seed7
+[2027-01-01 01:15:01] finished ('M2_gap100_w32', 7, 'trained') elapsed=5273s
+[2027-01-01 01:17:44] M1_gap50_w32 seed7 iter 500/500 informed rew/step 13.89 elapsed 166s
+[2027-01-01 01:17:45] M1_gap100_w32 seed7 iter 500/500 informed rew/step 49.98 elapsed 166s
+[2027-01-01 01:17:45] done M1_gap50_w32 seed7 wall=167s gap_term=25.9 inf_profit=1307 uninf_total=-191
+[2027-01-01 01:17:45] finished ('M1_gap50_w32', 7, 'trained') elapsed=5438s
+[2027-01-01 01:17:45] start M0_gap50_w32 seed0
+[2027-01-01 01:17:45] done M1_gap100_w32 seed7 wall=168s gap_term=68.8 inf_profit=2030 uninf_total=-1954
+[2027-01-01 01:17:45] start M0_gap50_w32 seed1
+[2027-01-01 01:17:45] finished ('M1_gap100_w32', 7, 'trained') elapsed=5438s
+[2027-01-01 01:17:47] M1_gap0_w32 seed7 iter 500/500 informed rew/step 6.11 elapsed 166s
+[2027-01-01 01:17:48] done M1_gap0_w32 seed7 wall=167s gap_term=9.8 inf_profit=283 uninf_total=993
+[2027-01-01 01:17:48] start M0_gap50_w32 seed2
+[2027-01-01 01:17:48] finished ('M1_gap0_w32', 7, 'trained') elapsed=5440s
+[2027-01-01 01:19:27] M0_gap50_w32 seed1 iter 500/500 informed rew/step 39.89 elapsed 101s
+[2027-01-01 01:19:28] M0_gap50_w32 seed0 iter 500/500 informed rew/step 52.45 elapsed 102s
+[2027-01-01 01:19:28] done M0_gap50_w32 seed1 wall=102s gap_term=21.9 inf_profit=1502 uninf_total=0
+[2027-01-01 01:19:28] finished ('M0_gap50_w32', 1, 'trained') elapsed=5540s
+[2027-01-01 01:19:28] start M0_gap50_w32 seed3
+[2027-01-01 01:19:29] done M0_gap50_w32 seed0 wall=103s gap_term=19.0 inf_profit=1531 uninf_total=0
+[2027-01-01 01:19:29] finished ('M0_gap50_w32', 0, 'trained') elapsed=5541s
+[2027-01-01 01:19:29] start M0_gap50_w32 seed4
+[2027-01-01 01:19:30] M0_gap50_w32 seed2 iter 500/500 informed rew/step 20.98 elapsed 103s
+[2027-01-01 01:19:31] done M0_gap50_w32 seed2 wall=103s gap_term=16.0 inf_profit=1550 uninf_total=0
+[2027-01-01 01:19:31] finished ('M0_gap50_w32', 2, 'trained') elapsed=5544s
+[2027-01-01 01:19:31] start M0_gap50_w32 seed5
+[2027-01-01 01:21:08] M0_gap50_w32 seed3 iter 500/500 informed rew/step 34.36 elapsed 100s
+[2027-01-01 01:21:09] done M0_gap50_w32 seed3 wall=101s gap_term=23.3 inf_profit=1474 uninf_total=0
+[2027-01-01 01:21:09] finished ('M0_gap50_w32', 3, 'trained') elapsed=5642s
+[2027-01-01 01:21:09] start M0_gap50_w32 seed6
+[2027-01-01 01:21:10] M0_gap50_w32 seed4 iter 500/500 informed rew/step 34.89 elapsed 101s
+[2027-01-01 01:21:11] done M0_gap50_w32 seed4 wall=102s gap_term=18.0 inf_profit=1533 uninf_total=0
+[2027-01-01 01:21:11] start M0_gap50_w32 seed7
+[2027-01-01 01:21:11] finished ('M0_gap50_w32', 4, 'trained') elapsed=5643s
+[2027-01-01 01:21:12] M0_gap50_w32 seed5 iter 500/500 informed rew/step 22.34 elapsed 101s
+[2027-01-01 01:21:13] done M0_gap50_w32 seed5 wall=102s gap_term=27.4 inf_profit=1431 uninf_total=0
+[2027-01-01 01:21:13] finished ('M0_gap50_w32', 5, 'trained') elapsed=5646s
+[2027-01-01 01:22:18] M0_gap50_w32 seed6 iter 500/500 informed rew/step 22.53 elapsed 69s
+[2027-01-01 01:22:19] done M0_gap50_w32 seed6 wall=70s gap_term=38.1 inf_profit=1265 uninf_total=0
+[2027-01-01 01:22:19] finished ('M0_gap50_w32', 6, 'trained') elapsed=5712s
+[2027-01-01 01:22:34] === 112 tasks, workers=3 ===
+[2027-01-01 01:22:34] cache hit M6_gap100_w32 seed0
+[2027-01-01 01:22:34] cache hit M6_gap50_w32 seed0
+[2027-01-01 01:22:34] cache hit M6_gap0_w32 seed0
+[2027-01-01 01:22:34] cache hit M4_gap100_w32 seed0
+[2027-01-01 01:22:34] cache hit M4_gap50_w32 seed0
+[2027-01-01 01:22:34] cache hit M4_gap0_w32 seed0
+[2027-01-01 01:22:34] cache hit M2_gap50_w32 seed0
+[2027-01-01 01:22:34] cache hit M2_gap0_w32 seed0
+[2027-01-01 01:22:34] cache hit M2_gap100_w32 seed0
+[2027-01-01 01:22:34] cache hit M1_gap100_w32 seed0
+[2027-01-01 01:22:34] cache hit M1_gap50_w32 seed0
+[2027-01-01 01:22:34] cache hit M6_gap100_w32 seed1
+[2027-01-01 01:22:34] cache hit M1_gap0_w32 seed0
+[2027-01-01 01:22:34] cache hit M6_gap50_w32 seed1
+[2027-01-01 01:22:34] cache hit M4_gap100_w32 seed1
+[2027-01-01 01:22:34] cache hit M6_gap0_w32 seed1
+[2027-01-01 01:22:34] cache hit M4_gap50_w32 seed1
+[2027-01-01 01:22:34] cache hit M4_gap0_w32 seed1
+[2027-01-01 01:22:34] cache hit M2_gap100_w32 seed1
+[2027-01-01 01:22:34] cache hit M2_gap0_w32 seed1
+[2027-01-01 01:22:34] cache hit M1_gap100_w32 seed1
+[2027-01-01 01:22:34] cache hit M2_gap50_w32 seed1
+[2027-01-01 01:22:34] cache hit M1_gap50_w32 seed1
+[2027-01-01 01:22:34] cache hit M6_gap100_w32 seed2
+[2027-01-01 01:22:34] cache hit M1_gap0_w32 seed1
+[2027-01-01 01:22:34] cache hit M6_gap50_w32 seed2
+[2027-01-01 01:22:34] cache hit M4_gap100_w32 seed2
+[2027-01-01 01:22:34] cache hit M6_gap0_w32 seed2
+[2027-01-01 01:22:34] cache hit M4_gap50_w32 seed2
+[2027-01-01 01:22:34] cache hit M2_gap100_w32 seed2
+[2027-01-01 01:22:34] cache hit M4_gap0_w32 seed2
+[2027-01-01 01:22:34] cache hit M2_gap0_w32 seed2
+[2027-01-01 01:22:34] cache hit M1_gap100_w32 seed2
+[2027-01-01 01:22:34] cache hit M2_gap50_w32 seed2
+[2027-01-01 01:22:34] cache hit M1_gap50_w32 seed2
+[2027-01-01 01:22:34] cache hit M6_gap100_w32 seed3
+[2027-01-01 01:22:34] cache hit M1_gap0_w32 seed2
+[2027-01-01 01:22:34] cache hit M6_gap0_w32 seed3
+[2027-01-01 01:22:34] cache hit M6_gap50_w32 seed3
+[2027-01-01 01:22:34] cache hit M4_gap100_w32 seed3
+[2027-01-01 01:22:34] cache hit M4_gap50_w32 seed3
+[2027-01-01 01:22:34] cache hit M4_gap0_w32 seed3
+[2027-01-01 01:22:34] cache hit M2_gap0_w32 seed3
+[2027-01-01 01:22:34] cache hit M2_gap50_w32 seed3
+[2027-01-01 01:22:34] cache hit M2_gap100_w32 seed3
+[2027-01-01 01:22:34] cache hit M1_gap100_w32 seed3
+[2027-01-01 01:22:34] cache hit M1_gap0_w32 seed3
+[2027-01-01 01:22:34] cache hit M6_gap100_w32 seed4
+[2027-01-01 01:22:34] cache hit M6_gap50_w32 seed4
+[2027-01-01 01:22:34] cache hit M6_gap0_w32 seed4
+[2027-01-01 01:22:34] cache hit M4_gap100_w32 seed4
+[2027-01-01 01:22:34] cache hit M4_gap50_w32 seed4
+[2027-01-01 01:22:34] cache hit M4_gap0_w32 seed4
+[2027-01-01 01:22:34] cache hit M2_gap100_w32 seed4
+[2027-01-01 01:22:34] cache hit M1_gap50_w32 seed3
+[2027-01-01 01:22:34] cache hit M2_gap50_w32 seed4
+[2027-01-01 01:22:34] cache hit M2_gap0_w32 seed4
+[2027-01-01 01:22:34] cache hit M1_gap50_w32 seed4
+[2027-01-01 01:22:34] cache hit M1_gap100_w32 seed4
+[2027-01-01 01:22:34] cache hit M6_gap100_w32 seed5
+[2027-01-01 01:22:34] cache hit M6_gap50_w32 seed5
+[2027-01-01 01:22:34] cache hit M6_gap0_w32 seed5
+[2027-01-01 01:22:34] cache hit M4_gap100_w32 seed5
+[2027-01-01 01:22:34] cache hit M4_gap0_w32 seed5
+[2027-01-01 01:22:34] cache hit M4_gap50_w32 seed5
+[2027-01-01 01:22:34] cache hit M2_gap100_w32 seed5
+[2027-01-01 01:22:34] cache hit M2_gap50_w32 seed5
+[2027-01-01 01:22:34] cache hit M2_gap0_w32 seed5
+[2027-01-01 01:22:34] finished ('M6_gap100_w32', 0, 'cached') elapsed=0s
+[2027-01-01 01:22:34] cache hit M1_gap100_w32 seed5
+[2027-01-01 01:22:34] cache hit M1_gap50_w32 seed5
+[2027-01-01 01:22:34] cache hit M1_gap0_w32 seed5
+[2027-01-01 01:22:34] cache hit M6_gap100_w32 seed6
+[2027-01-01 01:22:34] cache hit M6_gap50_w32 seed6
+[2027-01-01 01:22:34] cache hit M6_gap0_w32 seed6
+[2027-01-01 01:22:34] cache hit M4_gap100_w32 seed6
+[2027-01-01 01:22:34] cache hit M4_gap50_w32 seed6
+[2027-01-01 01:22:34] cache hit M4_gap0_w32 seed6
+[2027-01-01 01:22:34] cache hit M2_gap100_w32 seed6
+[2027-01-01 01:22:34] cache hit M2_gap50_w32 seed6
+[2027-01-01 01:22:34] cache hit M2_gap0_w32 seed6
+[2027-01-01 01:22:34] cache hit M1_gap100_w32 seed6
+[2027-01-01 01:22:34] cache hit M1_gap50_w32 seed6
+[2027-01-01 01:22:34] cache hit M1_gap0_w32 seed6
+[2027-01-01 01:22:34] cache hit M6_gap100_w32 seed7
+[2027-01-01 01:22:34] cache hit M6_gap50_w32 seed7
+[2027-01-01 01:22:34] cache hit M6_gap0_w32 seed7
+[2027-01-01 01:22:34] cache hit M4_gap100_w32 seed7
+[2027-01-01 01:22:34] cache hit M4_gap50_w32 seed7
+[2027-01-01 01:22:34] cache hit M4_gap0_w32 seed7
+[2027-01-01 01:22:34] cache hit M2_gap50_w32 seed7
+[2027-01-01 01:22:34] cache hit M2_gap0_w32 seed7
+[2027-01-01 01:22:34] cache hit M2_gap100_w32 seed7
+[2027-01-01 01:22:34] cache hit M1_gap100_w32 seed7
+[2027-01-01 01:22:34] cache hit M1_gap50_w32 seed7
+[2027-01-01 01:22:34] cache hit M1_gap0_w32 seed4
+[2027-01-01 01:22:34] cache hit M1_gap0_w32 seed7
+[2027-01-01 01:22:34] finished ('M4_gap100_w32', 0, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M4_gap50_w32', 0, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M6_gap50_w32', 0, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M6_gap0_w32', 0, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M4_gap0_w32', 0, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M2_gap50_w32', 0, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M2_gap0_w32', 0, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M1_gap100_w32', 0, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M2_gap100_w32', 0, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M1_gap50_w32', 0, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M6_gap100_w32', 1, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M1_gap0_w32', 0, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M6_gap50_w32', 1, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M4_gap100_w32', 1, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M6_gap0_w32', 1, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M4_gap50_w32', 1, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M4_gap0_w32', 1, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M2_gap100_w32', 1, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M2_gap0_w32', 1, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M1_gap100_w32', 1, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M2_gap50_w32', 1, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M1_gap50_w32', 1, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M6_gap100_w32', 2, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M1_gap0_w32', 1, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M6_gap50_w32', 2, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M4_gap100_w32', 2, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M6_gap0_w32', 2, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M4_gap50_w32', 2, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M2_gap100_w32', 2, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M4_gap0_w32', 2, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M2_gap0_w32', 2, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M1_gap100_w32', 2, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M1_gap50_w32', 2, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M2_gap50_w32', 2, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M6_gap100_w32', 3, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M6_gap0_w32', 3, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M1_gap0_w32', 2, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M4_gap100_w32', 3, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M6_gap50_w32', 3, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M4_gap50_w32', 3, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M4_gap0_w32', 3, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M2_gap0_w32', 3, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M2_gap50_w32', 3, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M2_gap100_w32', 3, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M1_gap100_w32', 3, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M1_gap0_w32', 3, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M6_gap100_w32', 4, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M6_gap50_w32', 4, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M6_gap0_w32', 4, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M4_gap100_w32', 4, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M4_gap50_w32', 4, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M4_gap0_w32', 4, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M2_gap100_w32', 4, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M2_gap50_w32', 4, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M2_gap0_w32', 4, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M1_gap50_w32', 3, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M1_gap50_w32', 4, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M1_gap100_w32', 4, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M6_gap100_w32', 5, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M6_gap50_w32', 5, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M6_gap0_w32', 5, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M4_gap100_w32', 5, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M4_gap0_w32', 5, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M4_gap50_w32', 5, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M2_gap100_w32', 5, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M2_gap50_w32', 5, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M2_gap0_w32', 5, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M1_gap100_w32', 5, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M1_gap50_w32', 5, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M1_gap0_w32', 5, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M6_gap100_w32', 6, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M6_gap50_w32', 6, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M6_gap0_w32', 6, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M4_gap100_w32', 6, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M4_gap50_w32', 6, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M4_gap0_w32', 6, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M2_gap100_w32', 6, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M2_gap50_w32', 6, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M2_gap0_w32', 6, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M1_gap100_w32', 6, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M1_gap50_w32', 6, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M1_gap0_w32', 6, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M6_gap100_w32', 7, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M6_gap50_w32', 7, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M6_gap0_w32', 7, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M4_gap100_w32', 7, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M4_gap50_w32', 7, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M4_gap0_w32', 7, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M2_gap50_w32', 7, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M2_gap0_w32', 7, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M1_gap100_w32', 7, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M1_gap50_w32', 7, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M2_gap100_w32', 7, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M1_gap0_w32', 4, 'cached') elapsed=0s
+[2027-01-01 01:22:34] finished ('M1_gap0_w32', 7, 'cached') elapsed=0s
+[2027-01-01 01:22:35] start M2_gap50_w64 seed2
+[2027-01-01 01:22:35] start M2_gap50_w64 seed1
+[2027-01-01 01:22:35] start M2_gap50_w64 seed0
+[2027-01-01 01:26:08] M2_gap50_w64 seed2 iter 500/500 informed rew/step 17.00 elapsed 203s
+[2027-01-01 01:26:08] M2_gap50_w64 seed1 iter 500/500 informed rew/step 19.87 elapsed 203s
+[2027-01-01 01:26:10] done M2_gap50_w64 seed2 wall=215s gap_term=30.6 inf_profit=974 uninf_total=-270
+[2027-01-01 01:26:10] start M2_gap50_w64 seed3
+[2027-01-01 01:26:10] finished ('M2_gap50_w64', 2, 'trained') elapsed=215s
+[2027-01-01 01:26:10] done M2_gap50_w64 seed1 wall=215s gap_term=26.6 inf_profit=760 uninf_total=10
+[2027-01-01 01:26:10] start M2_gap50_w64 seed4
+[2027-01-01 01:26:10] finished ('M2_gap50_w64', 1, 'trained') elapsed=215s
+[2027-01-01 01:26:10] M2_gap50_w64 seed0 iter 500/500 informed rew/step 22.75 elapsed 205s
+[2027-01-01 01:26:11] done M2_gap50_w64 seed0 wall=216s gap_term=24.9 inf_profit=774 uninf_total=133
+[2027-01-01 01:26:11] finished ('M2_gap50_w64', 0, 'trained') elapsed=216s
+[2027-01-01 01:26:11] start M2_gap50_w64 seed5
+[2027-01-01 01:29:36] M2_gap50_w64 seed4 iter 500/500 informed rew/step 19.04 elapsed 206s
+[2027-01-01 01:29:36] M2_gap50_w64 seed5 iter 500/500 informed rew/step 6.47 elapsed 206s
+[2027-01-01 01:29:37] done M2_gap50_w64 seed4 wall=207s gap_term=23.2 inf_profit=848 uninf_total=87
+[2027-01-01 01:29:37] start M2_gap50_w64 seed6
+[2027-01-01 01:29:37] finished ('M2_gap50_w64', 4, 'trained') elapsed=423s
+[2027-01-01 01:29:37] M2_gap50_w64 seed3 iter 500/500 informed rew/step 8.67 elapsed 208s
+[2027-01-01 01:29:37] done M2_gap50_w64 seed5 wall=207s gap_term=34.3 inf_profit=434 uninf_total=580
+[2027-01-01 01:29:37] start M2_gap50_w64 seed7
+[2027-01-01 01:29:37] finished ('M2_gap50_w64', 5, 'trained') elapsed=423s
+[2027-01-01 01:29:38] done M2_gap50_w64 seed3 wall=209s gap_term=31.0 inf_profit=653 uninf_total=317
+[2027-01-01 01:29:38] cache hit M0_gap50_w32 seed0
+[2027-01-01 01:29:38] finished ('M2_gap50_w64', 3, 'trained') elapsed=424s
+[2027-01-01 01:29:38] finished ('M0_gap50_w32', 0, 'cached') elapsed=424s
+[2027-01-01 01:29:38] cache hit M0_gap50_w32 seed1
+[2027-01-01 01:29:38] finished ('M0_gap50_w32', 1, 'cached') elapsed=424s
+[2027-01-01 01:29:38] cache hit M0_gap50_w32 seed2
+[2027-01-01 01:29:38] finished ('M0_gap50_w32', 2, 'cached') elapsed=424s
+[2027-01-01 01:29:38] cache hit M0_gap50_w32 seed3
+[2027-01-01 01:29:38] finished ('M0_gap50_w32', 3, 'cached') elapsed=424s
+[2027-01-01 01:29:38] cache hit M0_gap50_w32 seed4
+[2027-01-01 01:29:38] cache hit M0_gap50_w32 seed5
+[2027-01-01 01:29:38] finished ('M0_gap50_w32', 4, 'cached') elapsed=424s
+[2027-01-01 01:29:38] finished ('M0_gap50_w32', 5, 'cached') elapsed=424s
+[2027-01-01 01:29:38] cache hit M0_gap50_w32 seed6
+[2027-01-01 01:29:38] finished ('M0_gap50_w32', 6, 'cached') elapsed=424s
+[2027-01-01 01:29:38] start M0_gap50_w32 seed7
+[2027-01-01 01:31:21] M0_gap50_w32 seed7 iter 500/500 informed rew/step 28.83 elapsed 103s
+[2027-01-01 01:31:22] done M0_gap50_w32 seed7 wall=104s gap_term=32.2 inf_profit=1359 uninf_total=0
+[2027-01-01 01:31:22] finished ('M0_gap50_w32', 7, 'trained') elapsed=528s
+[2027-01-01 01:32:24] M2_gap50_w64 seed6 iter 500/500 informed rew/step 15.01 elapsed 167s
+[2027-01-01 01:32:24] M2_gap50_w64 seed7 iter 500/500 informed rew/step 21.27 elapsed 167s
+[2027-01-01 01:32:25] done M2_gap50_w64 seed6 wall=168s gap_term=36.4 inf_profit=197 uninf_total=592
+[2027-01-01 01:32:25] finished ('M2_gap50_w64', 6, 'trained') elapsed=591s
+[2027-01-01 01:32:25] done M2_gap50_w64 seed7 wall=168s gap_term=53.8 inf_profit=1498 uninf_total=-1211
+[2027-01-01 01:32:25] finished ('M2_gap50_w64', 7, 'trained') elapsed=591s
+[2027-01-01 01:32:25] === all done in 591s ===
