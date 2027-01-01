@@ -1,0 +1,9 @@
+{
+  "french_last_date": "2026-10-30",
+  "vix_last_date": "2026-12-30",
+  "paper_windows": 4471,
+  "paper_first_window_end": "2007-03-29",
+  "paper_last_window_end": "2024-12-31",
+  "extension_windows": 4930,
+  "extension_last_window_end": "2026-10-30"
+}

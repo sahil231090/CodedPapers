@@ -1,0 +1,21 @@
+{
+ "daily_latest": "2025-12-31",
+ "monthly_latest": "2025-12-31",
+ "n_factors": 153,
+ "n_complete_2007_2024": 153,
+ "themes": [
+  "accruals",
+  "debt_issuance",
+  "investment",
+  "low_leverage",
+  "low_risk",
+  "momentum",
+  "profit_growth",
+  "profitability",
+  "quality",
+  "seasonality",
+  "short_term_reversal",
+  "size",
+  "value"
+ ]
+}

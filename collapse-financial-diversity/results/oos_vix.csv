@@ -1,0 +1,12 @@
+spec,paper_r2,r2_oos,n,rmse
+author A 'vol only' = pc1_share -> VIX(t+5),0.2693,0.2692541386752052,4366,7.724763713424278
+author B 'vol+corr' = pc1+avg_abs_corr -> VIX(t+5),0.2669,0.2670524793505141,4366,7.736391905883668
+author C 'vol+dim' = pc1+avg_abs_corr+eff_rank -> VIX(t+5),0.2669,0.2669927813566152,4366,7.736706960959167
+author D 'vol+dVIX' = eff_rank+avg_abs_corr -> dVIX(t+1),-0.0041,-0.00414088572568283,4370,1.999821998836786
+ours: VIX(t) -> VIX(t+5),,0.7600067843453083,3466,3.4389765304811966
+ours: VIX+realised_vol20 -> VIX(t+5),,0.7568680553388943,3466,3.461391647800558
+ours: VIX+realised_vol20+avg_abs_corr -> VIX(t+5),,0.7563220182976227,3466,3.4652763451758153
+ours: VIX+realised_vol20+eff_rank -> VIX(t+5),,0.7566042504619506,3466,3.4632689914789045
+ours: VIX(t) -> VIX(t+1),,0.9323542399402264,3470,1.8250160518300618
+ours: VIX+avg_abs_corr+eff_rank -> VIX(t+1),,0.9322377776284662,3470,1.8265863955190382
+ours: avg_abs_corr+eff_rank -> dVIX(t+1),,-0.0004798196366224694,3470,1.8355668992074219
