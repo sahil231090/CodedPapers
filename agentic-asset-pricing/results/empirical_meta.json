@@ -1,0 +1,16 @@
+{
+  "search_days": 3481,
+  "confirm_days": 543,
+  "confirm_start": "2023-11-01",
+  "confirm_end": "2025-12-31",
+  "honest50_search_t_min": 1.8795358162221127,
+  "honest50_search_t_max": 5.140840122677422,
+  "honest50_confirm_t_median": 0.12111180141342687,
+  "honest50_confirm_t_max": 2.861210879501316,
+  "honest50_confirm_positive_mean": 26,
+  "honest50_mean_pairwise_corr_confirm": 0.0975186644773353,
+  "clip_frac_five_sigma_confirm": 0.0013601511814056502,
+  "overlap_honest_leaked": 19,
+  "leaked50_confirm_t_min": 0.543489531427436,
+  "leaked50_confirm_t_max": 3.0711421810904813
+}

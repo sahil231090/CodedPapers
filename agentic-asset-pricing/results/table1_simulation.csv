@@ -1,0 +1,36 @@
+procedure,label,world,headline_metric,estimate,mc_se,paper_table1,diff_vs_paper,any_false_rate,mean_fdp,power,mean_rejections,mean_registered_true,reps
+protocol_discovery_closed_eBH,"Protocol discovery (closed e-BH, end)",A,any_false,0.013,0.0025335171905233518,0.019,-0.006,0.013,0.013,,0.013,0.0,2000
+protocol_strict_eHolm_end,"Protocol strict (e-Holm, end)",A,any_false,0.013,0.0025335171905233518,0.019,-0.006,0.013,0.013,,0.013,0.0,2000
+protocol_strict_eHolm_union_daily,"Protocol strict (e-Holm, union over daily reads)",A,any_false,0.0355,0.00413865186016048,0.066,-0.030500000000000006,0.0355,0.0355,,0.036,0.0,2000
+ablation_fresh_t_BH,"Ablation fresh-window t, BH",A,any_false,0.097,0.006619471935460727,0.095,0.0020000000000000018,0.097,0.097,,0.112,0.0,2000
+ablation_fresh_t_BY,"Ablation fresh-window t, BY",A,any_false,0.0215,0.0032440926417928117,0.031,-0.009500000000000001,0.0215,0.0215,,0.022,0.0,2000
+ablation_fresh_t_Holm,"Ablation fresh-window t, Holm",A,any_false,0.0955,0.0065735440015542755,0.089,0.006500000000000006,0.0955,0.0955,,0.1,0.0,2000
+current_insample_hurdle3,Current practice in-sample hurdle t>3,A,any_false,0.9725,0.003657671975743734,0.968,0.0045000000000000595,0.9725,0.9725,,3.6005,0.0,2000
+current_insample_hurdle3.79,Current practice in-sample hurdle t>3.79,A,any_false,0.1945,0.008852912629808083,0.193,0.0015000000000000013,0.1945,0.1945,,0.2205,0.0,2000
+current_insample_BH_registered,Current practice in-sample BH (registered),A,any_false,1.0,0.0,1.0,0.0,1.0,1.0,,20.0,0.0,2000
+current_insample_BY_registered,Current practice in-sample BY (registered),A,any_false,1.0,0.0,1.0,0.0,1.0,1.0,,20.0,0.0,2000
+current_insample_shrinkage_approx,Current practice in-sample shrinkage approx.,A,any_false,1.0,0.0,1.0,0.0,1.0,1.0,,20.0,0.0,2000
+protocol_discovery_closed_eBH,"Protocol discovery (closed e-BH, end)",B,power,0.8355516976358695,0.0020035634621834854,0.822,0.013551697635869497,0.146,0.011195947230873702,0.8355516976358695,12.811,15.1995,2000
+protocol_strict_eHolm_end,"Protocol strict (e-Holm, end)",B,power,0.7046873100454757,0.002278433120448135,0.686,0.018687310045475636,0.0065,0.0005157259407259407,0.7046873100454757,10.661,15.1995,2000
+protocol_strict_eHolm_union_daily,"Protocol strict (e-Holm, union over daily reads)",B,power,0.7188402051272601,0.0022829768018843505,0.741,-0.02215979487273989,0.0155,0.0012465312465312465,0.7188402051272601,10.885,15.1995,2000
+ablation_fresh_t_BH,"Ablation fresh-window t, BH",B,power,0.8999689581703129,0.0016931162826686259,0.894,0.005968958170312844,0.3055,0.02434498634320616,0.8999689581703129,14.006,15.1995,2000
+ablation_fresh_t_BY,"Ablation fresh-window t, BY",B,power,0.8316033050669662,0.0019798541787981985,0.817,0.014603305066966277,0.0795,0.005956381322925441,0.8316033050669662,12.6725,15.1995,2000
+ablation_fresh_t_Holm,"Ablation fresh-window t, Holm",B,power,0.813447457279133,0.0020982364176775916,0.808,0.005447457279132983,0.055,0.004142762303056421,0.813447457279133,12.3695,15.1995,2000
+current_insample_hurdle3,Current practice in-sample hurdle t>3,B,power,0.9814388264921354,0.0008188703721228309,0.997,-0.015561173507864567,0.97,0.17422174199639368,0.9814388264921354,18.1525,15.1995,2000
+current_insample_hurdle3.79,Current practice in-sample hurdle t>3.79,B,power,0.8865822366294697,0.0015286386456207731,,,0.2095,0.01626316391941392,0.8865822366294697,13.68,15.1995,2000
+current_insample_BH_registered,Current practice in-sample BH (registered),B,power,1.0,0.0,,,1.0,0.24002500000000002,1.0,20.0,15.1995,2000
+current_insample_BY_registered,Current practice in-sample BY (registered),B,power,1.0,0.0,,,1.0,0.24002500000000002,1.0,20.0,15.1995,2000
+current_insample_shrinkage_approx,Current practice in-sample shrinkage approx.,B,power,1.0,0.0,,,1.0,0.24002500000000002,1.0,20.0,15.1995,2000
+protocol_discovery_closed_eBH,"Protocol discovery (closed e-BH, end)",C,power,0.5634994343891402,0.0025112347132581992,0.583,-0.019500565610859777,0.1075,0.011534555722055721,0.5634994343891402,8.6245,15.172,2000
+protocol_strict_eHolm_end,"Protocol strict (e-Holm, end)",C,power,0.410552440206852,0.0020128779351554025,0.463,-0.052447559793148024,0.0045,0.0006190476190476191,0.410552440206852,6.1965,15.172,2000
+protocol_strict_eHolm_union_daily,"Protocol strict (e-Holm, union over daily reads)",C,power,0.4287464438339439,0.0020558881598888635,0.51,-0.08125355616605612,0.011,0.0014045815295815295,0.4287464438339439,6.478,15.172,2000
+ablation_fresh_t_BH,"Ablation fresh-window t, BH",C,power,0.6991043251274869,0.0026515244940334406,0.69,0.009104325127486934,0.2465,0.024022837701514175,0.6991043251274869,10.8515,15.172,2000
+ablation_fresh_t_BY,"Ablation fresh-window t, BY",C,power,0.5660481931875314,0.00250856955493577,0.585,-0.018951806812468552,0.061,0.006420987345987346,0.5660481931875314,8.609,15.172,2000
+ablation_fresh_t_Holm,"Ablation fresh-window t, Holm",C,power,0.5341859836242189,0.002344077387240154,0.574,-0.03981401637578108,0.04,0.0045235070485070495,0.5341859836242189,8.102,15.172,2000
+current_insample_hurdle3,Current practice in-sample hurdle t>3,C,power,0.9813852456367163,0.0008178928560510297,0.998,-0.016614754363283746,0.9565,0.17274352876440724,0.9813852456367163,18.106,15.172,2000
+current_insample_hurdle3.79,Current practice in-sample hurdle t>3.79,C,power,0.8842596863104217,0.0015448698747980816,,,0.19,0.01461781277288243,0.8842596863104217,13.5935,15.172,2000
+current_insample_BH_registered,Current practice in-sample BH (registered),C,power,1.0,0.0,,,1.0,0.24139999999999998,1.0,20.0,15.172,2000
+current_insample_BY_registered,Current practice in-sample BY (registered),C,power,1.0,0.0,,,1.0,0.24139999999999998,1.0,20.0,15.172,2000
+current_insample_shrinkage_approx,Current practice in-sample shrinkage approx.,C,power,1.0,0.0,,,1.0,0.24139999999999998,1.0,20.0,15.172,2000
+violation_discovery_closed_eBH,"Boundary violation: discovery (closed e-BH, end)",V,any_false,0.32,0.010433332507574306,0.125,0.195,0.32,0.32,,0.6515,0.0,2000
+violation_strict_eHolm_union_daily,"Boundary violation: strict (e-Holm, union daily)",V,any_false,0.374,0.010822225292431315,0.337,0.03699999999999998,0.374,0.374,,0.449,0.0,2000
